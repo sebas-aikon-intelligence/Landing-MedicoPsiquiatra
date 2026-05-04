@@ -3,87 +3,128 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dr. César Mauricio Calvo Guillén — Médico Psiquiatra en Bogotá</title>
-  <meta name="description" content="Psiquiatra en Bogotá con más de 25 años de experiencia. Atención presencial en Clínica Reina Sofía y videoconsulta. Agenda tu cita hoy." />
+  <title>Dr. César Mauricio Calvo — Médico Psiquiatra en Bogotá</title>
+  <meta name="description" content="Psiquiatra en Bogotá con más de 25 años de experiencia. Especialista en depresión, ansiedad y salud mental. Clínica Reina Sofía." />
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dr. César Mauricio Calvo — Médico Psiquiatra" />
+  <meta property="og:description" content="Atención psiquiátrica humana y profesional en Bogotá. Más de 25 años de experiencia." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1200&q=80" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Scripts for Pro Max Experience -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --navy:        #162C45;
-      --navy-mid:    #1D3A57;
-      --teal:        #217368;
-      --teal-light:  #28897c;
-      --gold:        #B8965A;
-      --sand:        #F7F4EF;
+      /* Premium Color System (HSL for better harmony) */
+      --navy-h: 212; --navy-s: 51%; --navy-l: 18%;
+      --navy:        hsl(var(--navy-h), var(--navy-s), var(--navy-l));
+      --navy-mid:    hsl(var(--navy-h), var(--navy-s), 25%);
+      --navy-deep:   hsl(var(--navy-h), var(--navy-s), 12%);
+      
+      --teal-h: 172; --teal-s: 55%; --teal-l: 29%;
+      --teal:        hsl(var(--teal-h), var(--teal-s), var(--teal-l));
+      --teal-light:  hsl(var(--teal-h), var(--teal-s), 38%);
+      
+      --gold-h: 38; --gold-s: 41%; --gold-l: 54%;
+      --gold:        hsl(var(--gold-h), var(--gold-s), var(--gold-l));
+      --gold-bright: hsl(var(--gold-h), var(--gold-s), 65%);
+      
+      --sand:        #F9F7F2;
       --white:       #FFFFFF;
-      --text:        #1A2230;
-      --text-mid:    #4A5568;
-      --text-light:  #718096;
-      --border:      #E2E8F0;
+      --text:        #121826;
+      --text-mid:    #4B5563;
+      --text-light:  #9CA3AF;
+      --border:      rgba(0, 0, 0, 0.08);
+      --border-light: rgba(255, 255, 255, 0.1);
       --green-wa:    #25D366;
+      
+      /* Glassmorphism */
+      --glass-bg:    rgba(255, 255, 255, 0.7);
+      --glass-border: rgba(255, 255, 255, 0.3);
+      --glass-navy:  rgba(18, 30, 48, 0.85);
+      
+      --radius-sm:   6px;
+      --radius-md:   12px;
+      --radius-lg:   24px;
+      --shadow-sm:   0 4px 6px -1px rgb(0 0 0 / 0.1);
+      --shadow-md:   0 10px 15px -3px rgb(0 0 0 / 0.1);
+      --shadow-lg:   0 20px 25px -5px rgb(0 0 0 / 0.1);
+      --transition:  all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
     }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: initial; } /* Lenis handles smoothing */
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Outfit', sans-serif;
       color: var(--text);
       background: var(--white);
-      line-height: 1.65;
+      line-height: 1.6;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
-    h1, h2, h3, h4 { font-family: 'Lora', serif; line-height: 1.2; }
+    h1, h2, h3, h4 { font-family: 'Lora', serif; line-height: 1.1; font-weight: 600; }
     a { text-decoration: none; color: inherit; }
     img { display: block; max-width: 100%; }
 
     /* ── Utility ── */
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
     .eyebrow {
-      font-family: 'DM Sans', sans-serif;
-      font-size: 11px; font-weight: 600;
-      letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--teal); margin-bottom: 14px;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 16px;
+      display: flex; align-items: center; gap: 12px;
     }
-    .section-title { font-size: clamp(1.75rem, 3.5vw, 2.6rem); color: var(--navy); }
-    .section-sub { font-size: 1.05rem; color: var(--text-mid); line-height: 1.75; max-width: 540px; margin-top: 14px; }
+    .eyebrow::before { content: ''; width: 24px; height: 1.5px; background: currentColor; opacity: 0.5; }
+    
+    .section-title { font-size: clamp(2rem, 4vw, 3rem); color: var(--navy); letter-spacing: -0.02em; }
+    .section-sub { font-size: 1.1rem; color: var(--text-mid); line-height: 1.8; max-width: 580px; margin-top: 18px; }
 
     /* ── Buttons ── */
     .btn {
-      display: inline-flex; align-items: center; gap: 9px;
-      font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 600;
-      cursor: pointer; border: none; transition: all 0.2s; white-space: nowrap;
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 0.95rem; font-weight: 600;
+      cursor: pointer; border: none; transition: var(--transition); 
+      white-space: nowrap; border-radius: var(--radius-sm);
+      position: relative; overflow: hidden;
     }
     .btn-primary {
       background: var(--navy); color: var(--white);
-      padding: 14px 30px; border-radius: 4px;
+      padding: 16px 36px;
     }
-    .btn-primary:hover { background: var(--navy-mid); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(22,44,69,0.25); }
+    .btn-primary:hover { background: var(--navy-mid); transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    
     .btn-teal {
       background: var(--teal); color: var(--white);
-      padding: 14px 30px; border-radius: 4px;
+      padding: 16px 36px;
     }
-    .btn-teal:hover { background: var(--teal-light); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(33,115,104,0.3); }
+    .btn-teal:hover { background: var(--teal-light); transform: translateY(-3px); box-shadow: 0 10px 25px rgba(33,115,104,0.3); }
+    
     .btn-wa {
       background: var(--green-wa); color: var(--white);
-      padding: 14px 30px; border-radius: 4px;
+      padding: 16px 36px;
     }
-    .btn-wa:hover { background: #1ab955; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
+    .btn-wa:hover { background: #1da851; transform: translateY(-3px); box-shadow: 0 10px 25px rgba(37,211,102,0.35); }
+    
     .btn-ghost {
       background: transparent; color: var(--navy);
-      padding: 13px 28px; border-radius: 4px;
-      border: 1.5px solid var(--border);
+      padding: 15px 34px; border: 1.5px solid var(--border);
     }
-    .btn-ghost:hover { border-color: var(--navy); background: var(--sand); }
+    .btn-ghost:hover { border-color: var(--navy); background: var(--sand); transform: translateY(-3px); }
+    
     .btn-ghost-white {
-      background: transparent; color: rgba(255,255,255,0.85);
-      padding: 13px 28px; border-radius: 4px;
-      border: 1.5px solid rgba(255,255,255,0.3);
+      background: transparent; color: rgba(255,255,255,0.9);
+      padding: 15px 34px; border: 1.5px solid rgba(255,255,255,0.25);
     }
-    .btn-ghost-white:hover { border-color: rgba(255,255,255,0.7); color: #fff; background: rgba(255,255,255,0.08); }
+    .btn-ghost-white:hover { border-color: #fff; color: #fff; background: rgba(255,255,255,0.1); transform: translateY(-3px); }
 
     /* ── Scroll reveal ── */
     .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.65s ease, transform 0.65s ease; }
@@ -97,146 +138,169 @@
        NAV
     ══════════════════════════════════════ */
     .nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-      background: rgba(22, 44, 69, 0.97);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(255,255,255,0.07);
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: var(--glass-navy);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      transition: var(--transition);
     }
+    .nav.scrolled { padding: 4px 0; background: var(--navy-deep); }
     .nav-inner {
       display: flex; align-items: center; justify-content: space-between;
-      height: 64px;
+      height: 72px;
     }
-    .nav-brand { color: var(--white); }
-    .nav-brand strong { font-family: 'Lora', serif; font-size: 1rem; font-weight: 600; display: block; }
-    .nav-brand span { font-size: 0.72rem; font-weight: 300; color: rgba(255,255,255,0.5); letter-spacing: 0.06em; }
-    .nav-right { display: flex; align-items: center; gap: 20px; }
-    .nav-phone {
-      color: rgba(255,255,255,0.6); font-size: 0.82rem; font-weight: 400;
-      display: none;
-    }
-    .nav-phone a { color: rgba(255,255,255,0.85); font-weight: 600; }
-    .nav-phone a:hover { color: var(--gold); }
-    @media (min-width: 640px) { .nav-phone { display: block; } }
+    .nav-brand { color: var(--white); display: flex; flex-direction: column; }
+    .nav-brand strong { font-family: 'Lora', serif; font-size: 1.1rem; font-weight: 600; line-height: 1; }
+    .nav-brand span { font-size: 0.75rem; font-weight: 400; color: var(--gold); letter-spacing: 0.04em; margin-top: 4px; }
+    
+    .nav-menu { display: none; gap: 32px; align-items: center; }
+    @media (min-width: 1024px) { .nav-menu { display: flex; } }
+    .nav-link { color: rgba(255,255,255,0.7); font-size: 0.85rem; font-weight: 500; transition: var(--transition); }
+    .nav-link:hover { color: var(--white); }
+    
+    .nav-right { display: flex; align-items: center; gap: 24px; }
     .nav-cta {
-      background: var(--green-wa); color: var(--white);
-      padding: 9px 20px; border-radius: 4px;
-      font-size: 0.82rem; font-weight: 600;
-      display: flex; align-items: center; gap: 7px;
-      transition: background 0.2s;
+      background: var(--teal); color: var(--white);
+      padding: 10px 24px; border-radius: var(--radius-sm);
+      font-size: 0.85rem; font-weight: 600;
+      display: flex; align-items: center; gap: 8px;
+      transition: var(--transition);
     }
-    .nav-cta:hover { background: #1ab955; }
+    .nav-cta:hover { background: var(--teal-light); transform: translateY(-2px); }
+
+    .nav-mobile-toggle {
+      display: flex; flex-direction: column; gap: 5px;
+      cursor: pointer; width: 24px;
+    }
+    .nav-mobile-toggle span { width: 100%; height: 2px; background: #fff; border-radius: 2px; transition: var(--transition); }
+    @media (min-width: 1024px) { .nav-mobile-toggle { display: none; } }
+    
+    .mobile-menu {
+      position: fixed; inset: 0; background: var(--navy-deep);
+      z-index: 999; padding: 120px 40px;
+      display: flex; flex-direction: column; gap: 32px;
+      transform: translateX(100%); transition: var(--transition);
+    }
+    .mobile-menu.active { transform: translateX(0); }
+    .mobile-menu .nav-link { font-size: 1.5rem; color: #fff; font-weight: 600; }
+    
+    .nav-mobile-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-mobile-toggle.active span:nth-child(2) { opacity: 0; }
+    .nav-mobile-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
     /* ══════════════════════════════════════
        HERO
     ══════════════════════════════════════ */
     .hero {
       min-height: 100vh;
-      display: grid;
-      grid-template-columns: 1fr;
+      display: flex;
+      flex-direction: column;
       position: relative;
       overflow: hidden;
-      padding-top: 64px;
+      background: var(--navy-deep);
     }
-    @media (min-width: 900px) {
-      .hero { grid-template-columns: 1fr 1fr; }
-    }
+    @media (min-width: 1024px) { .hero { flex-direction: row; } }
 
     .hero-content {
-      background: var(--navy);
+      flex: 1.2;
       display: flex; flex-direction: column; justify-content: center;
-      padding: 80px 56px 80px 64px;
+      padding: 140px 40px 80px;
       position: relative; z-index: 2;
     }
-    @media (max-width: 900px) {
-      .hero-content { padding: 60px 32px; }
-    }
+    @media (min-width: 1024px) { .hero-content { padding: 80px 80px; } }
 
     .hero-eyebrow {
-      display: flex; align-items: center; gap: 10px;
-      margin-bottom: 28px;
+      margin-bottom: 32px;
     }
-    .hero-eyebrow-line { width: 32px; height: 1.5px; background: var(--teal); }
     .hero-eyebrow-text {
-      font-size: 11px; font-weight: 600; letter-spacing: 0.14em;
-      text-transform: uppercase; color: rgba(255,255,255,0.65);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--gold);
     }
 
     .hero h1 {
-      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+      font-size: clamp(2.5rem, 5vw, 4rem);
       color: var(--white); font-weight: 700;
-      line-height: 1.15; text-wrap: pretty;
-      margin-bottom: 24px;
+      line-height: 1.05; text-wrap: pretty;
+      margin-bottom: 32px; letter-spacing: -0.03em;
     }
-    .hero h1 em { color: var(--gold); font-style: italic; }
+    .hero h1 em { color: var(--gold); font-style: normal; position: relative; }
+    .hero h1 em::after { content: ''; position: absolute; bottom: 8px; left: 0; width: 100%; height: 4px; background: var(--teal); opacity: 0.3; z-index: -1; }
 
     .hero-sub {
-      font-size: 1.05rem; color: rgba(255,255,255,0.65);
-      line-height: 1.75; max-width: 440px; margin-bottom: 40px;
+      font-size: 1.2rem; color: rgba(255,255,255,0.6);
+      line-height: 1.7; max-width: 520px; margin-bottom: 48px;
     }
 
-    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 48px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 64px; }
 
     .hero-detail {
-      display: flex; align-items: center; gap: 10px;
-      font-size: 0.82rem; color: rgba(255,255,255,0.6);
+      display: flex; flex-wrap: wrap; align-items: center; gap: 24px;
+      font-size: 0.85rem; color: rgba(255,255,255,0.4);
     }
-    .hero-detail a { color: rgba(255,255,255,0.85); font-weight: 500; }
-    .hero-detail a:hover { color: var(--gold); }
-    .hero-detail-sep { color: rgba(255,255,255,0.2); }
+    .hero-detail span { display: flex; align-items: center; gap: 8px; }
+    .hero-detail svg { color: var(--teal); }
 
     /* Hero image panel */
     .hero-image {
-      position: relative; overflow: hidden; min-height: 400px;
+      flex: 1; position: relative; overflow: hidden; min-height: 450px;
     }
     .hero-image img {
       width: 100%; height: 100%;
-      object-fit: cover; object-position: center top;
-      filter: grayscale(15%) brightness(0.88);
+      object-fit: cover; object-position: center;
+      filter: saturate(0.8) brightness(0.9);
+      transition: transform 10s linear;
     }
+    .hero:hover .hero-image img { transform: scale(1.1); }
+    
     .hero-image-overlay {
       position: absolute; inset: 0;
-      background: linear-gradient(to right, var(--navy) 0%, transparent 40%);
-      pointer-events: none;
+      background: linear-gradient(to bottom, var(--navy-deep) 0%, transparent 20%, transparent 80%, var(--navy-deep) 100%);
     }
+    @media (min-width: 1024px) {
+      .hero-image-overlay {
+        background: linear-gradient(to right, var(--navy-deep) 0%, transparent 30%);
+      }
+    }
+
     .hero-badge {
-      position: absolute; bottom: 40px; right: 32px;
-      background: rgba(22,44,69,0.92); backdrop-filter: blur(8px);
-      border: 1px solid rgba(184,150,90,0.3);
-      border-radius: 6px; padding: 20px 24px;
-      text-align: center; color: var(--white);
+      position: absolute; bottom: 60px; left: 40px;
+      background: var(--glass-navy); backdrop-filter: blur(12px);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md); padding: 24px 32px;
+      color: var(--white); box-shadow: var(--shadow-lg);
     }
     .hero-badge-num {
       font-family: 'Lora', serif;
-      font-size: 2.4rem; font-weight: 700; line-height: 1;
-      color: var(--gold);
+      font-size: 3rem; font-weight: 600; line-height: 1;
+      color: var(--gold); margin-bottom: 8px;
     }
-    .hero-badge-num span { font-size: 1.4rem; }
-    .hero-badge-label { font-size: 0.75rem; font-weight: 500; color: rgba(255,255,255,0.6); margin-top: 5px; }
+    .hero-badge-label { font-size: 0.8rem; font-weight: 500; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.1em; }
 
     /* ══════════════════════════════════════
        STATS
     ══════════════════════════════════════ */
-    .stats { background: var(--white); border-bottom: 1px solid var(--border); }
-    .stats-inner {
+    .stats { background: var(--white); padding: 80px 0; }
+    .stats-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      divide-x: 1px solid var(--border);
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 32px;
     }
-    @media (min-width: 640px) { .stats-inner { grid-template-columns: repeat(4, 1fr); } }
     .stat {
-      padding: 36px 32px;
-      border-right: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
+      padding: 40px;
+      background: var(--sand);
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+      border: 1px solid var(--border);
     }
-    .stat:last-child { border-right: none; }
-    @media (min-width: 640px) { .stat { border-bottom: none; } }
+    .stat:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); background: #fff; }
     .stat-n {
       font-family: 'Lora', serif;
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      font-weight: 700; color: var(--navy); line-height: 1;
+      font-size: clamp(2.5rem, 4vw, 3.5rem);
+      font-weight: 600; color: var(--navy); line-height: 1;
     }
-    .stat-n sup { font-size: 55%; color: var(--teal); vertical-align: super; }
-    .stat-l { font-size: 0.8rem; color: var(--text-light); margin-top: 6px; line-height: 1.4; }
+    .stat-n sup { font-size: 40%; color: var(--teal); vertical-align: super; }
+    .stat-l { font-size: 0.9rem; color: var(--text-mid); margin-top: 12px; font-weight: 500; }
 
     /* ══════════════════════════════════════
        CREDENTIALS
@@ -308,46 +372,43 @@
     .why-cta { margin-top: 48px; }
 
     /* ══════════════════════════════════════
-       SERVICES — Horizontal cards with images
+       SERVICES
     ══════════════════════════════════════ */
-    .services { background: var(--sand); padding: 112px 0; }
+    .services { background: var(--sand); padding: 120px 0; }
     .services-header {
-      display: flex; flex-wrap: wrap; align-items: flex-end;
-      justify-content: space-between; gap: 24px; margin-bottom: 56px;
+      display: flex; flex-direction: column; gap: 24px; margin-bottom: 80px;
     }
+    @media (min-width: 1024px) { .services-header { flex-direction: row; align-items: flex-end; justify-content: space-between; } }
+    
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2px;
-      background: var(--border);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-    @media (max-width: 640px) {
-      .services-grid { grid-template-columns: 1fr; }
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
     }
     .service-card {
       background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition);
+      border: 1px solid var(--border);
       display: flex; flex-direction: column;
-      transition: background 0.2s;
-      cursor: default;
     }
-    .service-card:hover { background: #fafcff; }
+    .service-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-lg); }
     .service-img {
-      width: 100%; height: 200px; overflow: hidden;
+      width: 100%; height: 240px; overflow: hidden;
+      position: relative;
     }
-    .service-img img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(8%); transition: transform 0.5s ease; }
-    .service-card:hover .service-img img { transform: scale(1.03); }
-    .service-body { padding: 28px 28px 32px; flex: 1; display: flex; flex-direction: column; }
-    .service-body h3 { font-size: 1.1rem; color: var(--navy); margin-bottom: 10px; }
-    .service-body p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.7; flex: 1; }
+    .service-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
+    .service-card:hover .service-img img { transform: scale(1.1); }
+    
+    .service-body { padding: 32px; flex: 1; display: flex; flex-direction: column; }
+    .service-body h3 { font-size: 1.25rem; color: var(--navy); margin-bottom: 12px; }
+    .service-body p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.7; flex: 1; }
     .service-tag {
-      margin-top: 18px; display: inline-block;
-      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em;
+      margin-top: 24px; padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em;
       text-transform: uppercase; color: var(--teal);
-      border-top: 1px solid var(--border); padding-top: 14px;
-      width: 100%;
     }
 
     /* ══════════════════════════════════════
@@ -396,38 +457,39 @@
     /* ══════════════════════════════════════
        TESTIMONIALS
     ══════════════════════════════════════ */
-    .testimonials { background: var(--sand); padding: 112px 0; }
-    .testimonials-header { margin-bottom: 56px; }
+    .testimonials { background: var(--white); padding: 120px 0; }
+    .testimonials-header { margin-bottom: 80px; text-align: center; display: flex; flex-direction: column; align-items: center; }
     .testimonials-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
     }
     .t-card {
-      background: var(--white); border: 1px solid var(--border);
-      border-radius: 4px; padding: 36px;
+      background: var(--sand); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 48px;
       display: flex; flex-direction: column;
+      transition: var(--transition);
     }
-    .t-stars { display: flex; gap: 3px; color: var(--gold); font-size: 13px; margin-bottom: 20px; }
+    .t-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); background: #fff; }
+    .t-stars { display: flex; gap: 4px; color: var(--gold); font-size: 14px; margin-bottom: 24px; }
     .t-text {
       font-family: 'Lora', serif;
-      font-size: 0.975rem; color: var(--text);
-      line-height: 1.75; font-style: italic; flex: 1;
+      font-size: 1.1rem; color: var(--text);
+      line-height: 1.8; font-style: italic; flex: 1;
     }
     .t-meta {
-      margin-top: 24px; padding-top: 20px;
+      margin-top: 32px; padding-top: 24px;
       border-top: 1px solid var(--border);
-      display: flex; align-items: center; gap: 12px;
+      display: flex; align-items: center; gap: 16px;
     }
     .t-avatar {
-      width: 36px; height: 36px; border-radius: 50%;
-      background: var(--sand); border: 1px solid var(--border);
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--white); border: 1px solid var(--border);
       display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
+      flex-shrink: 0; color: var(--text-light);
     }
-    .t-avatar svg { color: var(--text-light); }
-    .t-name { font-size: 0.8rem; font-weight: 600; color: var(--navy); }
-    .t-location { font-size: 0.74rem; color: var(--text-light); }
+    .t-name { font-size: 0.95rem; font-weight: 700; color: var(--navy); }
+    .t-location { font-size: 0.85rem; color: var(--text-light); }
 
     /* ══════════════════════════════════════
        VERIFICATION
@@ -623,78 +685,96 @@
   <div class="container">
     <div class="nav-inner">
       <div class="nav-brand">
-        <strong>Dr. César Mauricio Calvo Guillén</strong>
-        <span>Médico Psiquiatra &nbsp;·&nbsp; Bogotá, Colombia</span>
+        <strong>Dr. César Mauricio Calvo</strong>
+        <span>Médico Psiquiatra · Bogotá</span>
       </div>
+      
+      <div class="nav-menu">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#por-que" class="nav-link">Por qué</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#tratamientos" class="nav-link">Tratamientos</a>
+        <a href="#ubicacion" class="nav-link">Contacto</a>
+      </div>
+
       <div class="nav-right">
-        <div class="nav-phone">
-          <a href="tel:3158917574">315 891 7574</a>
-        </div>
-        <a class="nav-cta" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <a class="nav-cta" href="https://wa.me/573158917574" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Agenda tu cita
         </a>
+        <div class="nav-mobile-toggle" id="menu-toggle">
+          <span></span><span></span><span></span>
+        </div>
       </div>
     </div>
   </div>
 </nav>
 
+<!-- ── MOBILE MENU ── -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#inicio" class="nav-link">Inicio</a>
+  <a href="#por-que" class="nav-link">Por qué elegirnos</a>
+  <a href="#servicios" class="nav-link">Servicios</a>
+  <a href="#tratamientos" class="nav-link">Tratamientos</a>
+  <a href="#ubicacion" class="nav-link">Ubicación y Contacto</a>
+  <div style="margin-top: 40px;">
+    <a href="tel:3158917574" class="btn btn-primary" style="width: 100%; justify-content: center;">Llamar ahora</a>
+  </div>
+</div>
+
 <!-- ── HERO ── -->
 <section class="hero" id="inicio">
   <div class="hero-content reveal">
     <div class="hero-eyebrow">
-      <div class="hero-eyebrow-line"></div>
-      <span class="hero-eyebrow-text">Médico Psiquiatra en Bogotá · Desde 1995</span>
+      <span class="hero-eyebrow-text">Médico Psiquiatra · Bogotá, Colombia</span>
     </div>
-    <h1>Atención psiquiátrica con el <em>tiempo y la escucha</em> que mereces.</h1>
-    <p class="hero-sub">El Dr. César Mauricio Calvo ofrece consultas con profundidad diagnóstica, sin afán y con un enfoque verdaderamente humano. Presencial en Bogotá o por videollamada desde cualquier lugar.</p>
+    <h1>Atención psiquiátrica con el <em>tiempo y la escucha</em> que usted merece.</h1>
+    <p class="hero-sub">El Dr. César Mauricio Calvo ofrece consultas con profundidad diagnóstica, sin afán y con un enfoque humano. Presencial o videollamada.</p>
     <div class="hero-btns">
-      <a class="btn btn-wa" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <a class="btn btn-wa" href="https://wa.me/573158917574" target="_blank">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
         Agendar por WhatsApp
       </a>
-      <a class="btn btn-ghost-white" href="tel:3158917574">
-        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-        Llamar
+      <a class="btn btn-ghost-white" href="#servicios">
+        Ver servicios
       </a>
     </div>
     <div class="hero-detail">
-      <span>Consultorio 404, Clínica Reina Sofía</span>
-      <span class="hero-detail-sep">·</span>
-      <span>Av. Cl. 127 #21-60, Bogotá</span>
-      <span class="hero-detail-sep">·</span>
-      <a href="tel:3158917574">315 891 7574</a>
+      <span><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg> Clínica Reina Sofía, Bogotá</span>
+      <span><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg> 315 891 7574</span>
     </div>
   </div>
 
   <div class="hero-image">
-    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=900&q=80&fit=crop&crop=faces" alt="Médico psiquiatra en consultorio" />
+    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1200&q=90&fit=crop" alt="Médico psiquiatra" />
     <div class="hero-image-overlay"></div>
-    <div class="hero-badge">
-      <div class="hero-badge-num"><span class="counter" data-target="68440">0</span><span>+</span></div>
-      <div class="hero-badge-label">Personas atendidas</div>
+    <div class="hero-badge reveal">
+      <div class="hero-badge-num"><span class="counter" data-target="68000">0</span>+</div>
+      <div class="hero-badge-label">Pacientes Atendidos</div>
     </div>
   </div>
 </section>
 
 <!-- ── STATS ── -->
 <section class="stats">
-  <div class="stats-inner" style="max-width:1120px; margin:0 auto; padding:0 32px;">
-    <div class="stat reveal">
-      <div class="stat-n"><span class="counter" data-target="25">0</span><sup>+</sup></div>
-      <div class="stat-l">Años de ejercicio profesional</div>
-    </div>
-    <div class="stat reveal reveal-d1">
-      <div class="stat-n"><span class="counter" data-target="227000">0</span><sup>+</sup></div>
-      <div class="stat-l">Consultas realizadas</div>
-    </div>
-    <div class="stat reveal reveal-d2">
-      <div class="stat-n">1989</div>
-      <div class="stat-l">Médico Cirujano desde</div>
-    </div>
-    <div class="stat reveal reveal-d3">
-      <div class="stat-n">1995</div>
-      <div class="stat-l">Especialista en Psiquiatría desde</div>
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <div class="stat-n"><span class="counter" data-target="25">0</span><sup>+</sup></div>
+        <div class="stat-l">Años de ejercicio profesional</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat-n"><span class="counter" data-target="227000">0</span><sup>+</sup></div>
+        <div class="stat-l">Consultas realizadas</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat-n">1989</div>
+        <div class="stat-l">Médico Cirujano desde</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat-n">1995</div>
+        <div class="stat-l">Especialista en Psiquiatría desde</div>
+      </div>
     </div>
   </div>
 </section>
@@ -1156,24 +1236,19 @@
 </section>
 
 <!-- ── FINAL CTA ── -->
-<section class="final-cta">
-  <div class="final-cta-inner">
-    <div class="final-cta-content reveal">
-      <h2>No tiene que enfrentar esto por su cuenta.</h2>
-      <p>El primer paso es una valoración. Una hora de conversación con el especialista puede cambiar la dirección de su proceso.</p>
-      <div class="final-cta-btns">
-        <a class="btn btn-wa" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener" style="font-size:1rem; padding:16px 32px;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Escribir por WhatsApp
-        </a>
-        <a class="btn btn-ghost-white" href="tel:3158917574" style="font-size:1rem; padding:16px 32px;">
-          Llamar: 315 891 7574
-        </a>
+<section class="final-cta" style="padding: 120px 0; background: var(--navy-deep); position: relative; overflow: hidden;">
+  <div class="container">
+    <div class="final-cta-card reveal" style="background: var(--navy); border-radius: var(--radius-lg); padding: 80px 60px; position: relative; overflow: hidden; border: 1px solid var(--border-light);">
+      <div style="position: relative; z-index: 2; max-width: 600px;">
+        <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); color: #fff; margin-bottom: 24px;">No tiene que enfrentar esto por su cuenta.</h2>
+        <p style="font-size: 1.2rem; color: rgba(255,255,255,0.6); margin-bottom: 48px; line-height: 1.7;">Una valoración profesional es el primer paso hacia la recuperación. Agende su cita hoy mismo.</p>
+        <div class="final-cta-btns" style="display: flex; flex-wrap: wrap; gap: 20px;">
+          <a class="btn btn-wa" href="https://wa.me/573158917574" style="padding: 20px 40px; font-size: 1.1rem;">Agendar por WhatsApp</a>
+          <a class="btn btn-ghost-white" href="tel:3158917574" style="padding: 20px 40px; font-size: 1.1rem;">Llamar ahora</a>
+        </div>
       </div>
-      <p class="final-note">Más de 68.000 personas han confiado en el Dr. Calvo.</p>
-    </div>
-    <div class="final-cta-image">
-      <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=800&q=80&fit=crop&crop=center" alt="Atención en salud mental" />
+      <!-- Background decoration -->
+      <div style="position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: var(--teal); filter: blur(150px); opacity: 0.15;"></div>
     </div>
   </div>
 </section>
@@ -1220,39 +1295,97 @@
 </a>
 
 <script>
-/* ── Scroll reveal ── */
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
-}, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
-document.querySelectorAll('.reveal').forEach(el => {
-  const rect = el.getBoundingClientRect();
-  if (rect.top < window.innerHeight && rect.bottom > 0) {
-    // Skip transition for already-visible elements
-    el.style.transition = 'none';
-    el.classList.add('in');
-    // Re-enable transition after paint so future state changes animate
-    requestAnimationFrame(() => requestAnimationFrame(() => el.style.transition = ''));
-  } else {
-    obs.observe(el);
-  }
-});
+  // ── LENIS SMOOTH SCROLL ──
+  const lenis = new Lenis();
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add((time) => {
+    lenis.raf(time * 1000);
+  });
+  gsap.ticker.lagSmoothing(0);
 
-/* ── Counters ── */
-function animCount(el) {
-  const target = parseInt(el.dataset.target);
-  const dur = 1600; const start = performance.now();
-  const fmt = n => n >= 10000 ? n.toLocaleString('es-CO') : n.toString();
-  (function tick(now) {
-    const p = Math.min((now - start) / dur, 1);
-    const ease = 1 - Math.pow(1 - p, 3);
-    el.textContent = fmt(Math.floor(ease * target));
-    if (p < 1) requestAnimationFrame(tick);
-  })(start);
-}
-const cObs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { animCount(e.target); cObs.unobserve(e.target); } });
-}, { threshold: 0.5 });
-document.querySelectorAll('.counter').forEach(el => cObs.observe(el));
+  // ── NAV SCROLL EFFECT ──
+  const nav = document.querySelector('.nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
+  });
+
+  // ── MOBILE MENU ──
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuLinks = mobileMenu.querySelectorAll('.nav-link');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('active');
+    menuToggle.classList.toggle('active');
+  });
+
+  menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('active');
+      menuToggle.classList.remove('active');
+    });
+  });
+
+  // ── GSAP ANIMATIONS ──
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Reveal animations
+  const reveals = document.querySelectorAll('.reveal');
+  reveals.forEach((el) => {
+    gsap.from(el, {
+      scrollTrigger: {
+        trigger: el,
+        start: "top 85%",
+        toggleActions: "play none none none"
+      },
+      y: 40,
+      opacity: 0,
+      duration: 1,
+      ease: "power3.out",
+      stagger: 0.2
+    });
+  });
+
+  // Hero specifically
+  gsap.from(".hero h1", {
+    y: 60,
+    opacity: 0,
+    duration: 1.2,
+    ease: "power4.out",
+    delay: 0.2
+  });
+
+  gsap.from(".hero-sub", {
+    y: 30,
+    opacity: 0,
+    duration: 1,
+    ease: "power3.out",
+    delay: 0.5
+  });
+
+  // Counters
+  const counters = document.querySelectorAll('.counter');
+  counters.forEach(counter => {
+    const target = parseInt(counter.dataset.target);
+    const obj = { val: 0 };
+    
+    gsap.to(obj, {
+      scrollTrigger: {
+        trigger: counter,
+        start: "top 90%",
+      },
+      val: target,
+      duration: 2,
+      ease: "power2.out",
+      onUpdate: () => {
+        counter.innerText = Math.floor(obj.val).toLocaleString('es-CO');
+      }
+    });
+  });
 </script>
 </body>
 </html>
