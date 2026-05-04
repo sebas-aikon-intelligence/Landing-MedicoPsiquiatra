@@ -127,12 +127,9 @@
     .btn-ghost-white:hover { border-color: #fff; color: #fff; background: rgba(255,255,255,0.1); transform: translateY(-3px); }
 
     /* ── Scroll reveal ── */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.65s ease, transform 0.65s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-    .reveal-d1 { transition-delay: 0.1s; }
-    .reveal-d2 { transition-delay: 0.2s; }
-    .reveal-d3 { transition-delay: 0.3s; }
-    .reveal-d4 { transition-delay: 0.4s; }
+    /* Handled by GSAP. We keep them visible by default so they appear even if JS fails, 
+       but GSAP will hide them immediately on load to start the animation. */
+    .reveal { visibility: hidden; }
 
     /* ══════════════════════════════════════
        NAV
@@ -188,6 +185,7 @@
     .nav-mobile-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
     .nav-mobile-toggle.active span:nth-child(2) { opacity: 0; }
     .nav-mobile-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
 
     /* ══════════════════════════════════════
        HERO
@@ -394,6 +392,101 @@
       display: flex; flex-direction: column;
     }
     .service-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-lg); }
+    .wa-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(37,211,102,0.4);
+    }
+
+    /* ══════════════════════════════════════
+       RESPONSIVE OVERRIDES (MOBILE FIRST)
+    ══════════════════════════════════════ */
+    
+    /* MOBILE (Default) */
+    @media (max-width: 767px) {
+      :root {
+        --container-padding: 20px;
+      }
+
+      .section-title { font-size: 1.75rem; text-align: center; line-height: 1.2; }
+      .section-sub { text-align: center; font-size: 1rem; margin-bottom: 40px; }
+      .eyebrow { justify-content: center; margin-bottom: 12px; }
+
+      /* Nav */
+      .nav-inner { height: 60px; }
+      .nav-brand strong { font-size: 0.9rem; }
+      .nav-brand span { display: none; }
+      .nav-cta { display: none; }
+
+      /* Hero */
+      .hero { min-height: auto; text-align: center; }
+      .hero-content { padding: 100px var(--container-padding) 40px; align-items: center; flex: none; }
+      .hero h1 { font-size: 2.1rem; line-height: 1.1; margin-bottom: 20px; }
+      .hero-sub { font-size: 1rem; margin-bottom: 32px; color: rgba(255,255,255,0.8); }
+      .hero-btns { flex-direction: column; width: 100%; gap: 12px; }
+      .hero-btns .btn { width: 100%; justify-content: center; padding: 16px; }
+      .hero-detail { flex-direction: column; gap: 12px; margin-top: 32px; font-size: 0.85rem; }
+      
+      .hero-image { min-height: 300px; flex: none; width: 100%; height: 350px; }
+      .hero-badge { 
+        bottom: 20px; left: 20px; right: 20px; padding: 16px; 
+        text-align: center; border-radius: 12px;
+      }
+      .hero-badge-num { font-size: 2.2rem; justify-content: center; }
+
+      /* Stats */
+      .stats { padding: 40px 0; }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .stat { padding: 20px 16px; text-align: center; }
+      .stat-n { font-size: 1.75rem; }
+      .stat-l { font-size: 0.7rem; }
+
+      /* Why */
+      .why-inner { flex-direction: column; gap: 40px; }
+      .why-left h2 { font-size: 1.8rem; }
+      .why-photo { height: 200px; margin-top: 24px; }
+      .why-list { grid-template-columns: 1fr; gap: 24px; }
+      .why-item { gap: 16px; }
+
+      /* Services */
+      .services-grid { grid-template-columns: 1fr; gap: 20px; }
+      .service-card { padding: 0; overflow: hidden; }
+      .service-body { padding: 24px; }
+      .service-body h3 { font-size: 1.25rem; }
+
+      /* Treatments */
+      .treatments-inner { flex-direction: column; gap: 40px; }
+      .treatments-list { grid-template-columns: 1fr; gap: 12px; }
+      .treatments-aside { flex: none; width: 100%; }
+
+      /* Testimonials */
+      .testimonials-grid { grid-template-columns: 1fr; gap: 20px; }
+      .t-card { padding: 24px; }
+      .t-text { font-size: 1rem; }
+
+      /* Verification */
+      .verification-inner { gap: 40px; }
+      .v-item { padding: 16px 0; }
+      .v-seal-side { margin-top: 20px; }
+
+      /* Location */
+      .location-inner { gap: 40px; }
+      .map-wrap { height: 300px; }
+
+      /* Final CTA */
+      .final-cta-card { padding: 40px 20px !important; }
+      .final-cta-card h2 { font-size: 1.75rem !important; }
+      .final-cta-btns { flex-direction: column; width: 100%; }
+      .final-cta-btns .btn { width: 100%; justify-content: center; }
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .hero-content { padding: 120px 40px 60px; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .why-inner { flex-direction: column; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+    }
+
     .service-img {
       width: 100%; height: 240px; overflow: hidden;
       position: relative;
@@ -660,7 +753,7 @@
     }
     .wa-float:hover {
       transform: scale(1.08);
-      box-shadow: 0 8px 28px rgba(37,211,102,0.55);
+      box-shadow: 0 8px 24px rgba(37,211,102,0.4);
     }
     .wa-float-label {
       position: absolute; right: 68px;
@@ -1336,36 +1429,42 @@
   // Reveal animations
   const reveals = document.querySelectorAll('.reveal');
   reveals.forEach((el) => {
-    gsap.from(el, {
-      scrollTrigger: {
-        trigger: el,
-        start: "top 85%",
-        toggleActions: "play none none none"
+    // We use fromTo to ensure they actually become visible
+    gsap.fromTo(el, 
+      { 
+        autoAlpha: 0, // autoAlpha handles both opacity and visibility:hidden
+        y: 40 
       },
-      y: 40,
-      opacity: 0,
-      duration: 1,
-      ease: "power3.out",
-      stagger: 0.2
-    });
+      {
+        scrollTrigger: {
+          trigger: el,
+          start: "top 90%",
+          toggleActions: "play none none none"
+        },
+        autoAlpha: 1,
+        y: 0,
+        duration: 1.2,
+        ease: "power3.out",
+        overwrite: "auto"
+      }
+    );
   });
 
   // Hero specifically
-  gsap.from(".hero h1", {
-    y: 60,
-    opacity: 0,
-    duration: 1.2,
-    ease: "power4.out",
-    delay: 0.2
-  });
+  gsap.fromTo(".hero h1", 
+    { autoAlpha: 0, y: 60 },
+    { autoAlpha: 1, y: 0, duration: 1.5, ease: "power4.out", delay: 0.4 }
+  );
 
-  gsap.from(".hero-sub", {
-    y: 30,
-    opacity: 0,
-    duration: 1,
-    ease: "power3.out",
-    delay: 0.5
-  });
+  gsap.fromTo(".hero-sub", 
+    { autoAlpha: 0, y: 30 },
+    { autoAlpha: 1, y: 0, duration: 1.2, ease: "power3.out", delay: 0.7 }
+  );
+
+  gsap.fromTo(".hero-btns",
+    { autoAlpha: 0, y: 20 },
+    { autoAlpha: 1, y: 0, duration: 1, ease: "power3.out", delay: 0.9 }
+  );
 
   // Counters
   const counters = document.querySelectorAll('.counter');
