@@ -1,20 +1,25 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dr. César Mauricio Calvo — Médico Psiquiatra en Bogotá</title>
-  <meta name="description" content="Psiquiatra en Bogotá con más de 25 años de experiencia. Especialista en depresión, ansiedad y salud mental. Clínica Reina Sofía." />
-  
+  <meta name="description"
+    content="Psiquiatra en Bogotá con más de 25 años de experiencia. Especialista en depresión, ansiedad y salud mental. Clínica Reina Sofía." />
+
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dr. César Mauricio Calvo — Médico Psiquiatra" />
-  <meta property="og:description" content="Atención psiquiátrica humana y profesional en Bogotá. Más de 25 años de experiencia." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1200&q=80" />
+  <meta property="og:description"
+    content="Atención psiquiátrica humana y profesional en Bogotá. Más de 25 años de experiencia." />
+  <meta property="og:image" content="images/doctor.jpeg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 
   <!-- Scripts for Pro Max Experience -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -22,47 +27,63 @@
   <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
 
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     :root {
       /* Premium Color System (HSL for better harmony) */
-      --navy-h: 212; --navy-s: 51%; --navy-l: 18%;
-      --navy:        hsl(var(--navy-h), var(--navy-s), var(--navy-l));
-      --navy-mid:    hsl(var(--navy-h), var(--navy-s), 25%);
-      --navy-deep:   hsl(var(--navy-h), var(--navy-s), 12%);
-      
-      --teal-h: 172; --teal-s: 55%; --teal-l: 29%;
-      --teal:        hsl(var(--teal-h), var(--teal-s), var(--teal-l));
-      --teal-light:  hsl(var(--teal-h), var(--teal-s), 38%);
-      
-      --gold-h: 38; --gold-s: 41%; --gold-l: 54%;
-      --gold:        hsl(var(--gold-h), var(--gold-s), var(--gold-l));
+      --navy-h: 212;
+      --navy-s: 51%;
+      --navy-l: 18%;
+      --navy: hsl(var(--navy-h), var(--navy-s), var(--navy-l));
+      --navy-mid: hsl(var(--navy-h), var(--navy-s), 25%);
+      --navy-deep: hsl(var(--navy-h), var(--navy-s), 12%);
+
+      --teal-h: 172;
+      --teal-s: 55%;
+      --teal-l: 29%;
+      --teal: hsl(var(--teal-h), var(--teal-s), var(--teal-l));
+      --teal-light: hsl(var(--teal-h), var(--teal-s), 38%);
+
+      --gold-h: 38;
+      --gold-s: 41%;
+      --gold-l: 54%;
+      --gold: hsl(var(--gold-h), var(--gold-s), var(--gold-l));
       --gold-bright: hsl(var(--gold-h), var(--gold-s), 65%);
-      
-      --sand:        #F9F7F2;
-      --white:       #FFFFFF;
-      --text:        #121826;
-      --text-mid:    #4B5563;
-      --text-light:  #9CA3AF;
-      --border:      rgba(0, 0, 0, 0.08);
+
+      --sand: #F9F7F2;
+      --white: #FFFFFF;
+      --text: #121826;
+      --text-mid: #4B5563;
+      --text-light: #9CA3AF;
+      --border: rgba(0, 0, 0, 0.08);
       --border-light: rgba(255, 255, 255, 0.1);
-      --green-wa:    #25D366;
-      
+      --green-wa: #25D366;
+
       /* Glassmorphism */
-      --glass-bg:    rgba(255, 255, 255, 0.7);
+      --glass-bg: rgba(255, 255, 255, 0.7);
       --glass-border: rgba(255, 255, 255, 0.3);
-      --glass-navy:  rgba(18, 30, 48, 0.85);
-      
-      --radius-sm:   6px;
-      --radius-md:   12px;
-      --radius-lg:   24px;
-      --shadow-sm:   0 4px 6px -1px rgb(0 0 0 / 0.1);
-      --shadow-md:   0 10px 15px -3px rgb(0 0 0 / 0.1);
-      --shadow-lg:   0 20px 25px -5px rgb(0 0 0 / 0.1);
-      --transition:  all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+      --glass-navy: rgba(18, 30, 48, 0.85);
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+      --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+      --transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
     }
 
-    html { scroll-behavior: initial; } /* Lenis handles smoothing */
+    html {
+      scroll-behavior: initial;
+    }
+
+    /* Lenis handles smoothing */
     body {
       font-family: 'Outfit', sans-serif;
       color: var(--text);
@@ -71,120 +92,305 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    h1, h2, h3, h4 { font-family: 'Lora', serif; line-height: 1.1; font-weight: 600; }
-    a { text-decoration: none; color: inherit; }
-    img { display: block; max-width: 100%; }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Lora', serif;
+      line-height: 1.1;
+      font-weight: 600;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
 
     /* ── Utility ── */
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
-    .eyebrow {
-      font-size: 11px; font-weight: 700;
-      letter-spacing: 0.18em; text-transform: uppercase;
-      color: var(--teal); margin-bottom: 16px;
-      display: flex; align-items: center; gap: 12px;
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
     }
-    .eyebrow::before { content: ''; width: 24px; height: 1.5px; background: currentColor; opacity: 0.5; }
-    
-    .section-title { font-size: clamp(2rem, 4vw, 3rem); color: var(--navy); letter-spacing: -0.02em; }
-    .section-sub { font-size: 1.1rem; color: var(--text-mid); line-height: 1.8; max-width: 580px; margin-top: 18px; }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 1.5px;
+      background: currentColor;
+      opacity: 0.5;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      font-size: 1.1rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      max-width: 580px;
+      margin-top: 18px;
+    }
 
     /* ── Buttons ── */
     .btn {
-      display: inline-flex; align-items: center; gap: 12px;
-      font-size: 0.95rem; font-weight: 600;
-      cursor: pointer; border: none; transition: var(--transition); 
-      white-space: nowrap; border-radius: var(--radius-sm);
-      position: relative; overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      white-space: nowrap;
+      border-radius: var(--radius-sm);
+      position: relative;
+      overflow: hidden;
     }
+
     .btn-primary {
-      background: var(--navy); color: var(--white);
+      background: var(--navy);
+      color: var(--white);
       padding: 16px 36px;
     }
-    .btn-primary:hover { background: var(--navy-mid); transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-    
+
+    .btn-primary:hover {
+      background: var(--navy-mid);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+
     .btn-teal {
-      background: var(--teal); color: var(--white);
+      background: var(--teal);
+      color: var(--white);
       padding: 16px 36px;
     }
-    .btn-teal:hover { background: var(--teal-light); transform: translateY(-3px); box-shadow: 0 10px 25px rgba(33,115,104,0.3); }
-    
+
+    .btn-teal:hover {
+      background: var(--teal-light);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(33, 115, 104, 0.3);
+    }
+
     .btn-wa {
-      background: var(--green-wa); color: var(--white);
+      background: var(--green-wa);
+      color: var(--white);
       padding: 16px 36px;
     }
-    .btn-wa:hover { background: #1da851; transform: translateY(-3px); box-shadow: 0 10px 25px rgba(37,211,102,0.35); }
-    
+
+    .btn-wa:hover {
+      background: #1da851;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+    }
+
     .btn-ghost {
-      background: transparent; color: var(--navy);
-      padding: 15px 34px; border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--navy);
+      padding: 15px 34px;
+      border: 1.5px solid var(--border);
     }
-    .btn-ghost:hover { border-color: var(--navy); background: var(--sand); transform: translateY(-3px); }
-    
+
+    .btn-ghost:hover {
+      border-color: var(--navy);
+      background: var(--sand);
+      transform: translateY(-3px);
+    }
+
     .btn-ghost-white {
-      background: transparent; color: rgba(255,255,255,0.9);
-      padding: 15px 34px; border: 1.5px solid rgba(255,255,255,0.25);
+      background: transparent;
+      color: rgba(255, 255, 255, 0.9);
+      padding: 15px 34px;
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
     }
-    .btn-ghost-white:hover { border-color: #fff; color: #fff; background: rgba(255,255,255,0.1); transform: translateY(-3px); }
+
+    .btn-ghost-white:hover {
+      border-color: #fff;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-3px);
+    }
 
     /* ── Scroll reveal ── */
     /* Handled by GSAP. We keep them visible by default so they appear even if JS fails, 
        but GSAP will hide them immediately on load to start the animation. */
-    .reveal { visibility: hidden; }
+    .reveal {
+      visibility: hidden;
+    }
 
     /* ══════════════════════════════════════
        NAV
     ══════════════════════════════════════ */
     .nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
       background: var(--glass-navy);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-light);
       transition: var(--transition);
     }
-    .nav.scrolled { padding: 4px 0; background: var(--navy-deep); }
+
+    .nav.scrolled {
+      padding: 4px 0;
+      background: var(--navy-deep);
+    }
+
     .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       height: 72px;
     }
-    .nav-brand { color: var(--white); display: flex; flex-direction: column; }
-    .nav-brand strong { font-family: 'Lora', serif; font-size: 1.1rem; font-weight: 600; line-height: 1; }
-    .nav-brand span { font-size: 0.75rem; font-weight: 400; color: var(--gold); letter-spacing: 0.04em; margin-top: 4px; }
-    
-    .nav-menu { display: none; gap: 32px; align-items: center; }
-    @media (min-width: 1024px) { .nav-menu { display: flex; } }
-    .nav-link { color: rgba(255,255,255,0.7); font-size: 0.85rem; font-weight: 500; transition: var(--transition); }
-    .nav-link:hover { color: var(--white); }
-    
-    .nav-right { display: flex; align-items: center; gap: 24px; }
-    .nav-cta {
-      background: var(--teal); color: var(--white);
-      padding: 10px 24px; border-radius: var(--radius-sm);
-      font-size: 0.85rem; font-weight: 600;
-      display: flex; align-items: center; gap: 8px;
+
+    .nav-brand {
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-brand strong {
+      font-family: 'Lora', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      line-height: 1;
+    }
+
+    .nav-brand span {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      margin-top: 4px;
+    }
+
+    .nav-menu {
+      display: none;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .nav-menu {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.85rem;
+      font-weight: 500;
       transition: var(--transition);
     }
-    .nav-cta:hover { background: var(--teal-light); transform: translateY(-2px); }
+
+    .nav-link:hover {
+      color: var(--white);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-cta {
+      background: var(--teal);
+      color: var(--white);
+      padding: 10px 24px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+
+    .nav-cta:hover {
+      background: var(--teal-light);
+      transform: translateY(-2px);
+    }
 
     .nav-mobile-toggle {
-      display: flex; flex-direction: column; gap: 5px;
-      cursor: pointer; width: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      width: 24px;
     }
-    .nav-mobile-toggle span { width: 100%; height: 2px; background: #fff; border-radius: 2px; transition: var(--transition); }
-    @media (min-width: 1024px) { .nav-mobile-toggle { display: none; } }
-    
+
+    .nav-mobile-toggle span {
+      width: 100%;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    @media (min-width: 1024px) {
+      .nav-mobile-toggle {
+        display: none;
+      }
+    }
+
     .mobile-menu {
-      position: fixed; inset: 0; background: var(--navy-deep);
-      z-index: 999; padding: 120px 40px;
-      display: flex; flex-direction: column; gap: 32px;
-      transform: translateX(100%); transition: var(--transition);
+      position: fixed;
+      inset: 0;
+      background: var(--navy-deep);
+      z-index: 999;
+      padding: 120px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      transform: translateX(100%);
+      transition: var(--transition);
     }
-    .mobile-menu.active { transform: translateX(0); }
-    .mobile-menu .nav-link { font-size: 1.5rem; color: #fff; font-weight: 600; }
-    
-    .nav-mobile-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-mobile-toggle.active span:nth-child(2) { opacity: 0; }
-    .nav-mobile-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu.active {
+      transform: translateX(0);
+    }
+
+    .mobile-menu .nav-link {
+      font-size: 1.5rem;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .nav-mobile-toggle.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-mobile-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-mobile-toggle.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
 
 
     /* ══════════════════════════════════════
@@ -198,63 +404,130 @@
       overflow: hidden;
       background: var(--navy-deep);
     }
-    @media (min-width: 1024px) { .hero { flex-direction: row; } }
+
+    @media (min-width: 1024px) {
+      .hero {
+        flex-direction: row;
+      }
+    }
 
     .hero-content {
       flex: 1.2;
-      display: flex; flex-direction: column; justify-content: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
       padding: 140px 40px 80px;
-      position: relative; z-index: 2;
+      position: relative;
+      z-index: 2;
     }
-    @media (min-width: 1024px) { .hero-content { padding: 80px 80px; } }
+
+    @media (min-width: 1024px) {
+      .hero-content {
+        padding: 80px 80px;
+      }
+    }
 
     .hero-eyebrow {
       margin-bottom: 32px;
     }
+
     .hero-eyebrow-text {
-      font-size: 12px; font-weight: 700; letter-spacing: 0.2em;
-      text-transform: uppercase; color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
     }
 
     .hero h1 {
       font-size: clamp(2.5rem, 5vw, 4rem);
-      color: var(--white); font-weight: 700;
-      line-height: 1.05; text-wrap: pretty;
-      margin-bottom: 32px; letter-spacing: -0.03em;
+      color: var(--white);
+      font-weight: 700;
+      line-height: 1.05;
+      text-wrap: pretty;
+      margin-bottom: 32px;
+      letter-spacing: -0.03em;
     }
-    .hero h1 em { color: var(--gold); font-style: normal; position: relative; }
-    .hero h1 em::after { content: ''; position: absolute; bottom: 8px; left: 0; width: 100%; height: 4px; background: var(--teal); opacity: 0.3; z-index: -1; }
+
+    .hero h1 em {
+      color: var(--gold);
+      font-style: normal;
+      position: relative;
+    }
+
+    .hero h1 em::after {
+      content: '';
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--teal);
+      opacity: 0.3;
+      z-index: -1;
+    }
 
     .hero-sub {
-      font-size: 1.2rem; color: rgba(255,255,255,0.6);
-      line-height: 1.7; max-width: 520px; margin-bottom: 48px;
+      font-size: 1.2rem;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 48px;
     }
 
-    .hero-btns { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 64px; }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 64px;
+    }
 
     .hero-detail {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 24px;
-      font-size: 0.85rem; color: rgba(255,255,255,0.4);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.4);
     }
-    .hero-detail span { display: flex; align-items: center; gap: 8px; }
-    .hero-detail svg { color: var(--teal); }
+
+    .hero-detail span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-detail svg {
+      color: var(--teal);
+    }
 
     /* Hero image panel */
     .hero-image {
-      flex: 1; position: relative; overflow: hidden; min-height: 450px;
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      min-height: 450px;
     }
+
     .hero-image img {
-      width: 100%; height: 100%;
-      object-fit: cover; object-position: center;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
       filter: saturate(0.8) brightness(0.9);
       transition: transform 10s linear;
     }
-    .hero:hover .hero-image img { transform: scale(1.1); }
-    
+
+    .hero:hover .hero-image img {
+      transform: scale(1.1);
+    }
+
     .hero-image-overlay {
-      position: absolute; inset: 0;
+      position: absolute;
+      inset: 0;
       background: linear-gradient(to bottom, var(--navy-deep) 0%, transparent 20%, transparent 80%, var(--navy-deep) 100%);
     }
+
     @media (min-width: 1024px) {
       .hero-image-overlay {
         background: linear-gradient(to right, var(--navy-deep) 0%, transparent 30%);
@@ -262,28 +535,49 @@
     }
 
     .hero-badge {
-      position: absolute; bottom: 60px; left: 40px;
-      background: var(--glass-navy); backdrop-filter: blur(12px);
+      position: absolute;
+      bottom: 60px;
+      left: 40px;
+      background: var(--glass-navy);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border-light);
-      border-radius: var(--radius-md); padding: 24px 32px;
-      color: var(--white); box-shadow: var(--shadow-lg);
+      border-radius: var(--radius-md);
+      padding: 24px 32px;
+      color: var(--white);
+      box-shadow: var(--shadow-lg);
     }
+
     .hero-badge-num {
       font-family: 'Lora', serif;
-      font-size: 3rem; font-weight: 600; line-height: 1;
-      color: var(--gold); margin-bottom: 8px;
+      font-size: 3rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--gold);
+      margin-bottom: 8px;
     }
-    .hero-badge-label { font-size: 0.8rem; font-weight: 500; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.1em; }
+
+    .hero-badge-label {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.6);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
 
     /* ══════════════════════════════════════
        STATS
     ══════════════════════════════════════ */
-    .stats { background: var(--white); padding: 80px 0; }
+    .stats {
+      background: var(--white);
+      padding: 80px 0;
+    }
+
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       gap: 32px;
     }
+
     .stat {
       padding: 40px;
       background: var(--sand);
@@ -291,14 +585,33 @@
       transition: var(--transition);
       border: 1px solid var(--border);
     }
-    .stat:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); background: #fff; }
+
+    .stat:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      background: #fff;
+    }
+
     .stat-n {
       font-family: 'Lora', serif;
       font-size: clamp(2.5rem, 4vw, 3.5rem);
-      font-weight: 600; color: var(--navy); line-height: 1;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1;
     }
-    .stat-n sup { font-size: 40%; color: var(--teal); vertical-align: super; }
-    .stat-l { font-size: 0.9rem; color: var(--text-mid); margin-top: 12px; font-weight: 500; }
+
+    .stat-n sup {
+      font-size: 40%;
+      color: var(--teal);
+      vertical-align: super;
+    }
+
+    .stat-l {
+      font-size: 0.9rem;
+      color: var(--text-mid);
+      margin-top: 12px;
+      font-weight: 500;
+    }
 
     /* ══════════════════════════════════════
        CREDENTIALS
@@ -308,398 +621,1052 @@
       padding: 56px 0;
       border-bottom: 1px solid var(--border);
     }
+
     .credentials-inner {
-      display: flex; flex-wrap: wrap; align-items: center;
-      justify-content: space-between; gap: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
     }
+
     .credentials-label {
-      font-size: 11px; font-weight: 600; letter-spacing: 0.14em;
-      text-transform: uppercase; color: var(--text-light);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-light);
       white-space: nowrap;
     }
-    .credentials-items { display: flex; flex-wrap: wrap; gap: 16px; flex: 1; justify-content: flex-end; }
-    .credential-pill {
-      display: flex; align-items: center; gap: 10px;
-      background: var(--white); border: 1px solid var(--border);
-      border-radius: 4px; padding: 12px 18px;
+
+    .credentials-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      flex: 1;
+      justify-content: flex-end;
     }
-    .credential-pill svg { color: var(--teal); flex-shrink: 0; }
-    .credential-pill-text strong { font-size: 0.82rem; color: var(--navy); display: block; font-weight: 600; }
-    .credential-pill-text span { font-size: 0.74rem; color: var(--text-light); }
+
+    .credential-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 12px 18px;
+    }
+
+    .credential-pill svg {
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .credential-pill-text strong {
+      font-size: 0.82rem;
+      color: var(--navy);
+      display: block;
+      font-weight: 600;
+    }
+
+    .credential-pill-text span {
+      font-size: 0.74rem;
+      color: var(--text-light);
+    }
+
     .credential-verified {
-      font-size: 0.68rem; font-weight: 600; color: var(--teal);
-      letter-spacing: 0.06em; text-transform: uppercase;
-      display: flex; align-items: center; gap: 4px; margin-top: 2px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--teal);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 2px;
     }
 
     /* ══════════════════════════════════════
        WHY — Editorial layout
     ══════════════════════════════════════ */
-    .why { padding: 112px 0; }
+    .why {
+      padding: 112px 0;
+    }
+
     .why-inner {
-      display: grid; gap: 80px;
+      display: grid;
+      gap: 80px;
       grid-template-columns: 1fr;
     }
+
     @media (min-width: 900px) {
-      .why-inner { grid-template-columns: 400px 1fr; align-items: start; }
+      .why-inner {
+        grid-template-columns: 400px 1fr;
+        align-items: start;
+      }
     }
-    .why-left { position: sticky; top: 96px; }
-    .why-left .section-title { margin-bottom: 20px; }
-    .why-left .section-sub { margin-bottom: 36px; }
+
+    .why-left {
+      position: sticky;
+      top: 96px;
+    }
+
+    .why-left .section-title {
+      margin-bottom: 20px;
+    }
+
+    .why-left .section-sub {
+      margin-bottom: 36px;
+    }
+
     .why-photo {
-      width: 100%; aspect-ratio: 4/5;
-      border-radius: 4px; overflow: hidden;
+      width: 100%;
+      aspect-ratio: 4/5;
+      border-radius: 4px;
+      overflow: hidden;
       margin-top: 40px;
     }
-    .why-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(10%); }
-    .why-list { display: flex; flex-direction: column; }
+
+    .why-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(10%);
+    }
+
+    .why-list {
+      display: flex;
+      flex-direction: column;
+    }
+
     .why-item {
-      display: grid; grid-template-columns: 48px 1fr;
-      gap: 0 24px; padding: 32px 0;
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 0 24px;
+      padding: 32px 0;
       border-bottom: 1px solid var(--border);
       transition: background 0.2s;
     }
-    .why-item:first-child { border-top: 1px solid var(--border); }
+
+    .why-item:first-child {
+      border-top: 1px solid var(--border);
+    }
+
     .why-num {
-      font-family: 'Lora', serif; font-size: 0.78rem;
-      color: var(--teal); font-weight: 600;
+      font-family: 'Lora', serif;
+      font-size: 0.78rem;
+      color: var(--teal);
+      font-weight: 600;
       padding-top: 4px;
     }
-    .why-content h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 8px; }
-    .why-content p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.7; }
-    .why-cta { margin-top: 48px; }
+
+    .why-content h3 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .why-content p {
+      font-size: 0.875rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+
+    .why-cta {
+      margin-top: 48px;
+    }
 
     /* ══════════════════════════════════════
        SERVICES
     ══════════════════════════════════════ */
-    .services { background: var(--sand); padding: 120px 0; }
-    .services-header {
-      display: flex; flex-direction: column; gap: 24px; margin-bottom: 80px;
+    .services {
+      background: var(--sand);
+      padding: 120px 0;
     }
-    @media (min-width: 1024px) { .services-header { flex-direction: row; align-items: flex-end; justify-content: space-between; } }
-    
+
+    .services-header {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 80px;
+    }
+
+    @media (min-width: 1024px) {
+      .services-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
     .services-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 32px;
     }
+
     .service-card {
       background: var(--white);
       border-radius: var(--radius-md);
       overflow: hidden;
       transition: var(--transition);
       border: 1px solid var(--border);
-      display: flex; flex-direction: column;
+      display: flex;
+      flex-direction: column;
     }
-    .service-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-lg); }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-lg);
+    }
+
     .wa-float:hover {
       transform: scale(1.08);
-      box-shadow: 0 10px 25px rgba(37,211,102,0.4);
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
     }
 
     /* ══════════════════════════════════════
        RESPONSIVE OVERRIDES (MOBILE FIRST)
     ══════════════════════════════════════ */
-    
+
     /* MOBILE (Default) */
     @media (max-width: 767px) {
       :root {
         --container-padding: 20px;
       }
 
-      .section-title { font-size: 1.75rem; text-align: center; line-height: 1.2; }
-      .section-sub { text-align: center; font-size: 1rem; margin-bottom: 40px; }
-      .eyebrow { justify-content: center; margin-bottom: 12px; }
+      .section-title {
+        font-size: 1.75rem;
+        text-align: center;
+        line-height: 1.2;
+      }
+
+      .section-sub {
+        text-align: center;
+        font-size: 1rem;
+        margin-bottom: 40px;
+      }
+
+      .eyebrow {
+        justify-content: center;
+        margin-bottom: 12px;
+      }
 
       /* Nav */
-      .nav-inner { height: 60px; }
-      .nav-brand strong { font-size: 0.9rem; }
-      .nav-brand span { display: none; }
-      .nav-cta { display: none; }
+      .nav-inner {
+        height: 60px;
+      }
+
+      .nav-brand strong {
+        font-size: 0.9rem;
+      }
+
+      .nav-brand span {
+        display: none;
+      }
+
+      .nav-cta {
+        display: none;
+      }
 
       /* Hero */
-      .hero { min-height: auto; text-align: center; }
-      .hero-content { padding: 100px var(--container-padding) 40px; align-items: center; flex: none; }
-      .hero h1 { font-size: 2.1rem; line-height: 1.1; margin-bottom: 20px; }
-      .hero-sub { font-size: 1rem; margin-bottom: 32px; color: rgba(255,255,255,0.8); }
-      .hero-btns { flex-direction: column; width: 100%; gap: 12px; }
-      .hero-btns .btn { width: 100%; justify-content: center; padding: 16px; }
-      .hero-detail { flex-direction: column; gap: 12px; margin-top: 32px; font-size: 0.85rem; }
-      
-      .hero-image { min-height: 300px; flex: none; width: 100%; height: 350px; }
-      .hero-badge { 
-        bottom: 20px; left: 20px; right: 20px; padding: 16px; 
-        text-align: center; border-radius: 12px;
+      .hero {
+        min-height: auto;
+        text-align: center;
       }
-      .hero-badge-num { font-size: 2.2rem; justify-content: center; }
+
+      .hero-content {
+        padding: 100px var(--container-padding) 40px;
+        align-items: center;
+        flex: none;
+      }
+
+      .hero h1 {
+        font-size: 2.1rem;
+        line-height: 1.1;
+        margin-bottom: 20px;
+      }
+
+      .hero-sub {
+        font-size: 1rem;
+        margin-bottom: 32px;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .hero-btns {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+      }
+
+      .hero-btns .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 16px;
+      }
+
+      .hero-detail {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 32px;
+        font-size: 0.85rem;
+      }
+
+      .hero-image {
+        min-height: 300px;
+        flex: none;
+        width: 100%;
+        height: 350px;
+      }
+
+      .hero-badge {
+        bottom: 20px;
+        left: 20px;
+        right: 20px;
+        padding: 16px;
+        text-align: center;
+        border-radius: 12px;
+      }
+
+      .hero-badge-num {
+        font-size: 2.2rem;
+        justify-content: center;
+      }
 
       /* Stats */
-      .stats { padding: 40px 0; }
-      .stats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-      .stat { padding: 20px 16px; text-align: center; }
-      .stat-n { font-size: 1.75rem; }
-      .stat-l { font-size: 0.7rem; }
+      .stats {
+        padding: 40px 0;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .stat {
+        padding: 20px 16px;
+        text-align: center;
+      }
+
+      .stat-n {
+        font-size: 1.75rem;
+      }
+
+      .stat-l {
+        font-size: 0.7rem;
+      }
 
       /* Why */
-      .why-inner { flex-direction: column; gap: 40px; }
-      .why-left h2 { font-size: 1.8rem; }
-      .why-photo { height: 200px; margin-top: 24px; }
-      .why-list { grid-template-columns: 1fr; gap: 24px; }
-      .why-item { gap: 16px; }
+      .why-inner {
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .why-left h2 {
+        font-size: 1.8rem;
+      }
+
+      .why-photo {
+        height: 200px;
+        margin-top: 24px;
+      }
+
+      .why-list {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .why-item {
+        gap: 16px;
+      }
 
       /* Services */
-      .services-grid { grid-template-columns: 1fr; gap: 20px; }
-      .service-card { padding: 0; overflow: hidden; }
-      .service-body { padding: 24px; }
-      .service-body h3 { font-size: 1.25rem; }
+      .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .service-card {
+        padding: 0;
+        overflow: hidden;
+      }
+
+      .service-body {
+        padding: 24px;
+      }
+
+      .service-body h3 {
+        font-size: 1.25rem;
+      }
 
       /* Treatments */
-      .treatments-inner { flex-direction: column; gap: 40px; }
-      .treatments-list { grid-template-columns: 1fr; gap: 12px; }
-      .treatments-aside { flex: none; width: 100%; }
+      .treatments-inner {
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .treatments-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .treatments-aside {
+        flex: none;
+        width: 100%;
+      }
 
       /* Testimonials */
-      .testimonials-grid { grid-template-columns: 1fr; gap: 20px; }
-      .t-card { padding: 24px; }
-      .t-text { font-size: 1rem; }
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .t-card {
+        padding: 24px;
+      }
+
+      .t-text {
+        font-size: 1rem;
+      }
 
       /* Verification */
-      .verification-inner { gap: 40px; }
-      .v-item { padding: 16px 0; }
-      .v-seal-side { margin-top: 20px; }
+      .verification-inner {
+        gap: 40px;
+      }
+
+      .v-item {
+        padding: 16px 0;
+      }
+
+      .v-seal-side {
+        margin-top: 20px;
+      }
 
       /* Location */
-      .location-inner { gap: 40px; }
-      .map-wrap { height: 300px; }
+      .location-inner {
+        gap: 40px;
+      }
+
+      .map-wrap {
+        height: 300px;
+      }
 
       /* Final CTA */
-      .final-cta-card { padding: 40px 20px !important; }
-      .final-cta-card h2 { font-size: 1.75rem !important; }
-      .final-cta-btns { flex-direction: column; width: 100%; }
-      .final-cta-btns .btn { width: 100%; justify-content: center; }
+      .final-cta-card {
+        padding: 40px 20px !important;
+      }
+
+      .final-cta-card h2 {
+        font-size: 1.75rem !important;
+      }
+
+      .final-cta-btns {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .final-cta-btns .btn {
+        width: 100%;
+        justify-content: center;
+      }
     }
 
     /* TABLET */
     @media (min-width: 768px) and (max-width: 1023px) {
-      .hero-content { padding: 120px 40px 60px; }
-      .stats-grid { grid-template-columns: 1fr 1fr; }
-      .why-inner { flex-direction: column; }
-      .services-grid { grid-template-columns: 1fr 1fr; }
+      .hero-content {
+        padding: 120px 40px 60px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .why-inner {
+        flex-direction: column;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
     .service-img {
-      width: 100%; height: 240px; overflow: hidden;
+      width: 100%;
+      height: 240px;
+      overflow: hidden;
       position: relative;
     }
-    .service-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
-    .service-card:hover .service-img img { transform: scale(1.1); }
-    
-    .service-body { padding: 32px; flex: 1; display: flex; flex-direction: column; }
-    .service-body h3 { font-size: 1.25rem; color: var(--navy); margin-bottom: 12px; }
-    .service-body p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.7; flex: 1; }
+
+    .service-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .service-card:hover .service-img img {
+      transform: scale(1.1);
+    }
+
+    .service-body {
+      padding: 32px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-body h3 {
+      font-size: 1.25rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .service-body p {
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+      flex: 1;
+    }
+
     .service-tag {
-      margin-top: 24px; padding-top: 20px;
+      margin-top: 24px;
+      padding-top: 20px;
       border-top: 1px solid var(--border);
-      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em;
-      text-transform: uppercase; color: var(--teal);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--teal);
     }
 
     /* ══════════════════════════════════════
        TREATMENTS — Minimal list style
     ══════════════════════════════════════ */
-    .treatments { padding: 112px 0; }
+    .treatments {
+      padding: 112px 0;
+    }
+
     .treatments-inner {
-      display: grid; gap: 80px;
+      display: grid;
+      gap: 80px;
       grid-template-columns: 1fr;
     }
+
     @media (min-width: 900px) {
-      .treatments-inner { grid-template-columns: 1fr 400px; align-items: start; }
+      .treatments-inner {
+        grid-template-columns: 1fr 400px;
+        align-items: start;
+      }
     }
-    .treatments-list-wrap .section-title { margin-bottom: 8px; }
-    .treatments-list-wrap .section-sub { margin-bottom: 48px; }
+
+    .treatments-list-wrap .section-title {
+      margin-bottom: 8px;
+    }
+
+    .treatments-list-wrap .section-sub {
+      margin-bottom: 48px;
+    }
+
     .treatments-list {
-      columns: 2; column-gap: 0;
+      columns: 2;
+      column-gap: 0;
       list-style: none;
     }
-    @media (max-width: 500px) { .treatments-list { columns: 1; } }
+
+    @media (max-width: 500px) {
+      .treatments-list {
+        columns: 1;
+      }
+    }
+
     .treatments-list li {
       break-inside: avoid;
       border-bottom: 1px solid var(--border);
       padding: 14px 0;
-      display: flex; align-items: center; gap: 12px;
-      font-size: 0.9rem; color: var(--text-mid);
-      cursor: pointer; transition: color 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--text-mid);
+      cursor: pointer;
+      transition: color 0.2s;
     }
-    .treatments-list li:hover { color: var(--navy); }
-    .treatments-list li svg { color: var(--teal); flex-shrink: 0; opacity: 0.7; }
-    .treatments-list li:hover svg { opacity: 1; }
+
+    .treatments-list li:hover {
+      color: var(--navy);
+    }
+
+    .treatments-list li svg {
+      color: var(--teal);
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+
+    .treatments-list li:hover svg {
+      opacity: 1;
+    }
+
     .treatments-aside {
-      position: sticky; top: 96px;
+      position: sticky;
+      top: 96px;
     }
+
     .treatments-photo {
-      width: 100%; aspect-ratio: 3/4;
-      border-radius: 4px; overflow: hidden;
+      width: 100%;
+      aspect-ratio: 3/4;
+      border-radius: 4px;
+      overflow: hidden;
     }
-    .treatments-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    .treatments-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
     .treatments-cta {
-      margin-top: 28px; background: var(--navy);
-      border-radius: 4px; padding: 28px 24px;
+      margin-top: 28px;
+      background: var(--navy);
+      border-radius: 4px;
+      padding: 28px 24px;
     }
-    .treatments-cta p { font-size: 0.875rem; color: rgba(255,255,255,0.8); margin-bottom: 18px; line-height: 1.6; }
+
+    .treatments-cta p {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
 
     /* ══════════════════════════════════════
        TESTIMONIALS
     ══════════════════════════════════════ */
-    .testimonials { background: var(--white); padding: 120px 0; }
-    .testimonials-header { margin-bottom: 80px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .testimonials {
+      background: var(--white);
+      padding: 120px 0;
+    }
+
+    .testimonials-header {
+      margin-bottom: 80px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
     .testimonials-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 32px;
     }
+
     .t-card {
-      background: var(--sand); border: 1px solid var(--border);
-      border-radius: var(--radius-md); padding: 48px;
-      display: flex; flex-direction: column;
+      background: var(--sand);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
       transition: var(--transition);
     }
-    .t-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); background: #fff; }
-    .t-stars { display: flex; gap: 4px; color: var(--gold); font-size: 14px; margin-bottom: 24px; }
+
+    .t-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      background: #fff;
+    }
+
+    .t-stars {
+      display: flex;
+      gap: 4px;
+      color: var(--gold);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
     .t-text {
       font-family: 'Lora', serif;
-      font-size: 1.1rem; color: var(--text);
-      line-height: 1.8; font-style: italic; flex: 1;
+      font-size: 1.1rem;
+      color: var(--text);
+      line-height: 1.8;
+      font-style: italic;
+      flex: 1;
     }
+
     .t-meta {
-      margin-top: 32px; padding-top: 24px;
+      margin-top: 32px;
+      padding-top: 24px;
       border-top: 1px solid var(--border);
-      display: flex; align-items: center; gap: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
     }
+
     .t-avatar {
-      width: 48px; height: 48px; border-radius: 50%;
-      background: var(--white); border: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0; color: var(--text-light);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--text-light);
     }
-    .t-name { font-size: 0.95rem; font-weight: 700; color: var(--navy); }
-    .t-location { font-size: 0.85rem; color: var(--text-light); }
+
+    .t-name {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .t-location {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
 
     /* ══════════════════════════════════════
        VERIFICATION
     ══════════════════════════════════════ */
-    .verification { background: var(--navy); padding: 112px 0; }
+    .verification {
+      background: var(--navy);
+      padding: 112px 0;
+    }
+
     .verification-inner {
-      display: grid; gap: 80px;
+      display: grid;
+      gap: 80px;
       grid-template-columns: 1fr;
     }
+
     @media (min-width: 900px) {
-      .verification-inner { grid-template-columns: 1fr 1fr; align-items: center; }
+      .verification-inner {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+      }
     }
-    .verification .eyebrow { color: rgba(255,255,255,0.4); }
-    .verification .section-title { color: var(--white); margin-bottom: 16px; }
-    .verification > .verification-inner > div:first-child p {
-      color: rgba(255,255,255,0.6); font-size: 1rem; line-height: 1.75; margin-bottom: 40px;
+
+    .verification .eyebrow {
+      color: rgba(255, 255, 255, 0.4);
     }
-    .v-list { display: flex; flex-direction: column; gap: 0; }
+
+    .verification .section-title {
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .verification>.verification-inner>div:first-child p {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 1rem;
+      line-height: 1.75;
+      margin-bottom: 40px;
+    }
+
+    .v-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
     .v-item {
-      display: flex; align-items: flex-start; gap: 16px;
-      padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-    .v-item:first-child { border-top: 1px solid rgba(255,255,255,0.08); }
+
+    .v-item:first-child {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
     .v-icon {
-      width: 36px; height: 36px; border-radius: 4px;
-      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
-    .v-icon svg { color: var(--teal); }
-    .v-text strong { font-size: 0.875rem; color: var(--white); display: block; margin-bottom: 2px; }
-    .v-text span { font-size: 0.8rem; color: rgba(255,255,255,0.65); }
+
+    .v-icon svg {
+      color: var(--teal);
+    }
+
+    .v-text strong {
+      font-size: 0.875rem;
+      color: var(--white);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .v-text span {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
     .v-link {
-      display: inline-flex; align-items: center; gap: 8px;
-      margin-top: 32px; color: var(--gold);
-      font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em;
-      border-bottom: 1px solid rgba(184,150,90,0.35); padding-bottom: 2px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 32px;
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid rgba(184, 150, 90, 0.35);
+      padding-bottom: 2px;
       transition: color 0.2s, border-color 0.2s;
     }
-    .v-link:hover { color: #d4ae72; border-color: rgba(212,174,114,0.6); }
+
+    .v-link:hover {
+      color: #d4ae72;
+      border-color: rgba(212, 174, 114, 0.6);
+    }
 
     /* Seal side */
-    .v-seal-side { display: flex; flex-direction: column; gap: 24px; }
-    .v-seal-photo { border-radius: 4px; overflow: hidden; aspect-ratio: 4/3; }
-    .v-seal-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(20%) brightness(0.7); }
+    .v-seal-side {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .v-seal-photo {
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .v-seal-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(20%) brightness(0.7);
+    }
+
     .v-seal-card {
-      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 4px; padding: 28px 28px;
-      display: flex; align-items: center; gap: 24px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 4px;
+      padding: 28px 28px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
     }
+
     .v-seal-emblem {
-      width: 72px; height: 72px; border-radius: 50%;
-      border: 2px solid rgba(184,150,90,0.4);
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 2px solid rgba(184, 150, 90, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
-    .v-seal-emblem svg { color: var(--gold); }
-    .v-seal-info strong { color: var(--white); font-size: 0.875rem; display: block; margin-bottom: 4px; }
-    .v-seal-info span { font-size: 0.78rem; color: rgba(255,255,255,0.65); line-height: 1.5; display: block; }
+
+    .v-seal-emblem svg {
+      color: var(--gold);
+    }
+
+    .v-seal-info strong {
+      color: var(--white);
+      font-size: 0.875rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .v-seal-info span {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.5;
+      display: block;
+    }
 
     /* ══════════════════════════════════════
        LOCATION
     ══════════════════════════════════════ */
-    .location { padding: 112px 0; background: var(--white); }
+    .location {
+      padding: 112px 0;
+      background: var(--white);
+    }
+
     .location-inner {
-      display: grid; gap: 80px;
+      display: grid;
+      gap: 80px;
       grid-template-columns: 1fr;
     }
+
     @media (min-width: 900px) {
-      .location-inner { grid-template-columns: 380px 1fr; align-items: start; }
+      .location-inner {
+        grid-template-columns: 380px 1fr;
+        align-items: start;
+      }
     }
-    .location h3 { font-size: 1.4rem; color: var(--navy); margin-bottom: 32px; }
-    .loc-items { display: flex; flex-direction: column; gap: 0; }
+
+    .location h3 {
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: 32px;
+    }
+
+    .loc-items {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
     .loc-item {
-      display: flex; align-items: flex-start; gap: 16px;
-      padding: 20px 0; border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
     }
-    .loc-item:first-child { border-top: 1px solid var(--border); }
+
+    .loc-item:first-child {
+      border-top: 1px solid var(--border);
+    }
+
     .loc-item-icon {
-      width: 36px; height: 36px; border-radius: 4px;
-      background: var(--sand); display: flex; align-items: center;
-      justify-content: center; flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 4px;
+      background: var(--sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
-    .loc-item-icon svg { color: var(--teal); }
-    .loc-item-text strong { font-size: 0.82rem; font-weight: 600; color: var(--navy); display: block; margin-bottom: 3px; }
-    .loc-item-text span { font-size: 0.82rem; color: var(--text-mid); line-height: 1.55; }
-    .loc-item-text a { color: var(--teal); font-weight: 600; }
-    .loc-item-text a:hover { color: var(--navy); }
-    .loc-btns { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .loc-item-icon svg {
+      color: var(--teal);
+    }
+
+    .loc-item-text strong {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .loc-item-text span {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+      line-height: 1.55;
+    }
+
+    .loc-item-text a {
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    .loc-item-text a:hover {
+      color: var(--navy);
+    }
+
+    .loc-btns {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
     .map-wrap {
-      border-radius: 4px; overflow: hidden;
-      box-shadow: 0 2px 24px rgba(0,0,0,0.08);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 24px rgba(0, 0, 0, 0.08);
       height: 420px;
     }
-    .map-wrap iframe { width: 100%; height: 100%; border: none; }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
 
     /* ══════════════════════════════════════
        FINAL CTA
     ══════════════════════════════════════ */
-    .final-cta { position: relative; overflow: hidden; padding: 0; }
+    .final-cta {
+      position: relative;
+      overflow: hidden;
+      padding: 0;
+    }
+
     .final-cta-inner {
-      display: grid; grid-template-columns: 1fr;
+      display: grid;
+      grid-template-columns: 1fr;
     }
-    @media (min-width: 900px) { .final-cta-inner { grid-template-columns: 1fr 1fr; } }
+
+    @media (min-width: 900px) {
+      .final-cta-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
     .final-cta-content {
-      background: var(--navy); padding: 100px 64px 100px 64px;
-      display: flex; flex-direction: column; justify-content: center;
+      background: var(--navy);
+      padding: 100px 64px 100px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
-    @media (max-width: 900px) { .final-cta-content { padding: 72px 32px; } }
+
+    @media (max-width: 900px) {
+      .final-cta-content {
+        padding: 72px 32px;
+      }
+    }
+
     .final-cta-content h2 {
-      font-size: clamp(1.75rem, 3.5vw, 2.6rem); color: var(--white); margin-bottom: 18px; text-wrap: pretty;
+      font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+      color: var(--white);
+      margin-bottom: 18px;
+      text-wrap: pretty;
     }
-    .final-cta-content p { color: rgba(255,255,255,0.6); font-size: 1rem; line-height: 1.75; margin-bottom: 40px; max-width: 420px; }
-    .final-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
-    .final-note { font-size: 0.78rem; color: rgba(255,255,255,0.35); }
-    .final-cta-image { position: relative; min-height: 360px; }
-    .final-cta-image img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(15%) brightness(0.75); }
+
+    .final-cta-content p {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 1rem;
+      line-height: 1.75;
+      margin-bottom: 40px;
+      max-width: 420px;
+    }
+
+    .final-cta-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .final-note {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    .final-cta-image {
+      position: relative;
+      min-height: 360px;
+    }
+
+    .final-cta-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(15%) brightness(0.75);
+    }
+
     .final-cta-image::after {
-      content: ''; position: absolute; inset: 0;
+      content: '';
+      position: absolute;
+      inset: 0;
       background: linear-gradient(to right, var(--navy) 0%, transparent 40%);
     }
 
@@ -707,784 +1674,1057 @@
        FOOTER
     ══════════════════════════════════════ */
     footer {
-      background: #0F1E30; color: rgba(255,255,255,0.5);
+      background: #0F1E30;
+      color: rgba(255, 255, 255, 0.5);
       padding: 64px 0 40px;
     }
+
     .footer-inner {
-      display: grid; gap: 48px;
+      display: grid;
+      gap: 48px;
       grid-template-columns: 1fr;
     }
-    @media (min-width: 768px) { .footer-inner { grid-template-columns: 1.8fr 1fr 1fr; } }
-    .footer-brand strong { font-family: 'Lora', serif; color: var(--white); font-size: 1rem; display: block; margin-bottom: 6px; }
-    .footer-brand-sub { font-size: 0.75rem; color: var(--teal); font-weight: 500; letter-spacing: 0.04em; margin-bottom: 14px; }
-    .footer-brand p { font-size: 0.82rem; line-height: 1.7; }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        grid-template-columns: 1.8fr 1fr 1fr;
+      }
+    }
+
+    .footer-brand strong {
+      font-family: 'Lora', serif;
+      color: var(--white);
+      font-size: 1rem;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .footer-brand-sub {
+      font-size: 0.75rem;
+      color: var(--teal);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+
+    .footer-brand p {
+      font-size: 0.82rem;
+      line-height: 1.7;
+    }
+
     .footer-emergency {
-      margin-top: 20px; padding: 12px 16px;
-      background: rgba(220,38,38,0.1); border: 1px solid rgba(220,38,38,0.2);
-      border-radius: 4px; font-size: 0.75rem; color: rgba(252,165,165,0.8); line-height: 1.55;
+      margin-top: 20px;
+      padding: 12px 16px;
+      background: rgba(220, 38, 38, 0.1);
+      border: 1px solid rgba(220, 38, 38, 0.2);
+      border-radius: 4px;
+      font-size: 0.75rem;
+      color: rgba(252, 165, 165, 0.8);
+      line-height: 1.55;
     }
+
     .footer-col h4 {
-      font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 600;
-      letter-spacing: 0.12em; text-transform: uppercase;
-      color: rgba(255,255,255,0.55); margin-bottom: 18px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 18px;
     }
-    .footer-col a, .footer-col p {
-      font-size: 0.82rem; color: rgba(255,255,255,0.72);
-      display: block; margin-bottom: 10px; transition: color 0.2s;
+
+    .footer-col a,
+    .footer-col p {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.72);
+      display: block;
+      margin-bottom: 10px;
+      transition: color 0.2s;
     }
-    .footer-col a:hover { color: var(--teal); }
+
+    .footer-col a:hover {
+      color: var(--teal);
+    }
+
     .footer-bottom {
-      margin-top: 56px; padding-top: 24px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      display: flex; flex-wrap: wrap; justify-content: space-between;
-      gap: 8px; font-size: 0.75rem;
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.75rem;
     }
 
     /* ══════════════════════════════════════
        WA FLOAT
     ══════════════════════════════════════ */
     .wa-float {
-      position: fixed; bottom: 28px; right: 28px; z-index: 500;
-      width: 56px; height: 56px; border-radius: 50%;
-      background: var(--green-wa); color: var(--white);
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 18px rgba(37,211,102,0.4);
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 500;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--green-wa);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 18px rgba(37, 211, 102, 0.4);
       transition: transform 0.2s, box-shadow 0.2s;
     }
+
     .wa-float:hover {
       transform: scale(1.08);
-      box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
     }
+
     .wa-float-label {
-      position: absolute; right: 68px;
-      background: var(--navy); color: var(--white);
-      padding: 7px 14px; border-radius: 4px;
-      font-size: 0.78rem; font-weight: 600; white-space: nowrap;
-      opacity: 0; pointer-events: none; transition: opacity 0.2s;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      position: absolute;
+      right: 68px;
+      background: var(--navy);
+      color: var(--white);
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     }
-    .wa-float:hover .wa-float-label { opacity: 1; }
+
+    .wa-float:hover .wa-float-label {
+      opacity: 1;
+    }
 
     @media (max-width: 480px) {
-      .wa-float { bottom: 16px; right: 16px; }
-      .container { padding: 0 20px; }
+      .wa-float {
+        bottom: 16px;
+        right: 16px;
+      }
+
+      .container {
+        padding: 0 20px;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<!-- ── NAV ── -->
-<nav class="nav">
-  <div class="container">
-    <div class="nav-inner">
-      <div class="nav-brand">
-        <strong>Dr. César Mauricio Calvo</strong>
-        <span>Médico Psiquiatra · Bogotá</span>
-      </div>
-      
-      <div class="nav-menu">
-        <a href="#inicio" class="nav-link">Inicio</a>
-        <a href="#por-que" class="nav-link">Por qué</a>
-        <a href="#servicios" class="nav-link">Servicios</a>
-        <a href="#tratamientos" class="nav-link">Tratamientos</a>
-        <a href="#ubicacion" class="nav-link">Contacto</a>
-      </div>
+  <!-- ── NAV ── -->
+  <nav class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="nav-brand">
+          <strong>Dr. César Mauricio Calvo</strong>
+          <span>Médico Psiquiatra · Bogotá</span>
+        </div>
 
-      <div class="nav-right">
-        <a class="nav-cta" href="https://wa.me/573158917574" target="_blank">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Agenda tu cita
-        </a>
-        <div class="nav-mobile-toggle" id="menu-toggle">
-          <span></span><span></span><span></span>
+        <div class="nav-menu">
+          <a href="#inicio" class="nav-link">Inicio</a>
+          <a href="#por-que" class="nav-link">Por qué</a>
+          <a href="#servicios" class="nav-link">Servicios</a>
+          <a href="#tratamientos" class="nav-link">Tratamientos</a>
+          <a href="#ubicacion" class="nav-link">Contacto</a>
         </div>
-      </div>
-    </div>
-  </div>
-</nav>
 
-<!-- ── MOBILE MENU ── -->
-<div class="mobile-menu" id="mobile-menu">
-  <a href="#inicio" class="nav-link">Inicio</a>
-  <a href="#por-que" class="nav-link">Por qué elegirnos</a>
-  <a href="#servicios" class="nav-link">Servicios</a>
-  <a href="#tratamientos" class="nav-link">Tratamientos</a>
-  <a href="#ubicacion" class="nav-link">Ubicación y Contacto</a>
-  <div style="margin-top: 40px;">
-    <a href="tel:3158917574" class="btn btn-primary" style="width: 100%; justify-content: center;">Llamar ahora</a>
-  </div>
-</div>
-
-<!-- ── HERO ── -->
-<section class="hero" id="inicio">
-  <div class="hero-content reveal">
-    <div class="hero-eyebrow">
-      <span class="hero-eyebrow-text">Médico Psiquiatra · Bogotá, Colombia</span>
-    </div>
-    <h1>Atención psiquiátrica con el <em>tiempo y la escucha</em> que usted merece.</h1>
-    <p class="hero-sub">El Dr. César Mauricio Calvo ofrece consultas con profundidad diagnóstica, sin afán y con un enfoque humano. Presencial o videollamada.</p>
-    <div class="hero-btns">
-      <a class="btn btn-wa" href="https://wa.me/573158917574" target="_blank">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        Agendar por WhatsApp
-      </a>
-      <a class="btn btn-ghost-white" href="#servicios">
-        Ver servicios
-      </a>
-    </div>
-    <div class="hero-detail">
-      <span><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg> Clínica Reina Sofía, Bogotá</span>
-      <span><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg> 315 891 7574</span>
-    </div>
-  </div>
-
-  <div class="hero-image">
-    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1200&q=90&fit=crop" alt="Médico psiquiatra" />
-    <div class="hero-image-overlay"></div>
-    <div class="hero-badge reveal">
-      <div class="hero-badge-num"><span class="counter" data-target="68000">0</span>+</div>
-      <div class="hero-badge-label">Pacientes Atendidos</div>
-    </div>
-  </div>
-</section>
-
-<!-- ── STATS ── -->
-<section class="stats">
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat reveal">
-        <div class="stat-n"><span class="counter" data-target="25">0</span><sup>+</sup></div>
-        <div class="stat-l">Años de ejercicio profesional</div>
-      </div>
-      <div class="stat reveal">
-        <div class="stat-n"><span class="counter" data-target="227000">0</span><sup>+</sup></div>
-        <div class="stat-l">Consultas realizadas</div>
-      </div>
-      <div class="stat reveal">
-        <div class="stat-n">1989</div>
-        <div class="stat-l">Médico Cirujano desde</div>
-      </div>
-      <div class="stat reveal">
-        <div class="stat-n">1995</div>
-        <div class="stat-l">Especialista en Psiquiatría desde</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── CREDENTIALS ── -->
-<section class="credentials">
-  <div class="container">
-    <div class="credentials-inner reveal">
-      <span class="credentials-label">Formación y habilitación</span>
-      <div class="credentials-items">
-        <div class="credential-pill">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-          <div class="credential-pill-text">
-            <strong>Universidad Nacional de Colombia</strong>
-            <span>Médico Cirujano · 1989</span>
-            <div class="credential-verified">
-              <svg width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-              Verificado
-            </div>
-          </div>
-        </div>
-        <div class="credential-pill">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-          <div class="credential-pill-text">
-            <strong>Universidad del Rosario</strong>
-            <span>Especialista en Psiquiatría · 1995</span>
-            <div class="credential-verified">
-              <svg width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-              Verificado
-            </div>
-          </div>
-        </div>
-        <div class="credential-pill">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
-          <div class="credential-pill-text">
-            <strong>Habilitado por Minsalud</strong>
-            <span>Distintivo DHSS0630915 · ReTHUS CC 19394695</span>
-            <div class="credential-verified">
-              <svg width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-              Habilitado
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── WHY ── -->
-<section class="why" id="por-que">
-  <div class="container">
-    <div class="why-inner">
-      <div class="why-left reveal">
-        <div class="eyebrow">Por qué elegirnos</div>
-        <h2 class="section-title">Una consulta diferente.</h2>
-        <p class="section-sub">Aquí el tiempo de la cita es el que la situación requiere. No hay afán, no hay fórmulas genéricas. Hay escucha real y un plan pensado para usted.</p>
-        <a class="btn btn-primary" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener" style="margin-top:28px;">
-          Agendar cita
-          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <div class="why-photo">
-          <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=700&q=80&fit=crop&crop=center" alt="Consultorio médico" loading="lazy" />
-        </div>
-      </div>
-
-      <div class="why-list reveal reveal-d1">
-        <div class="why-item">
-          <span class="why-num">01</span>
-          <div class="why-content">
-            <h3>Consultas sin prisa</h3>
-            <p>Cada cita tiene el tiempo necesario para escuchar, entender y orientar con claridad. Sin límite de reloj, sin protocolos apresurados.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="why-num">02</span>
-          <div class="why-content">
-            <h3>Diagnóstico integral</h3>
-            <p>Se evalúa el contexto completo —biológico, psicológico y social— para un plan de tratamiento que tenga sentido para su vida.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="why-num">03</span>
-          <div class="why-content">
-            <h3>Disponibilidad real</h3>
-            <p>Citas disponibles con rapidez. Sin semanas de espera. El agendamiento es directo, sin intermediarios ni procesos complicados.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="why-num">04</span>
-          <div class="why-content">
-            <h3>25 años de práctica sostenida</h3>
-            <p>Más de 227.000 consultas realizadas en Colombia. Experiencia clínica acumulada que se traduce en criterio diagnóstico sólido.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="why-num">05</span>
-          <div class="why-content">
-            <h3>Presencial y videoconsulta</h3>
-            <p>Consulte en el consultorio de la Clínica Reina Sofía o por videollamada desde cualquier ciudad del país o desde el exterior.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="why-num">06</span>
-          <div class="why-content">
-            <h3>Confidencialidad y ética</h3>
-            <p>Su proceso es estrictamente confidencial. El marco ético y deontológico de la práctica médica es innegociable aquí.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── SERVICES ── -->
-<section class="services" id="servicios">
-  <div class="container">
-    <div class="services-header">
-      <div class="reveal">
-        <div class="eyebrow">Servicios</div>
-        <h2 class="section-title">¿Cómo podemos<br/>ayudarle?</h2>
-      </div>
-      <p class="section-sub reveal reveal-d1" style="max-width:360px; margin-top:0;">La misma calidad diagnóstica, adaptada al formato que mejor se ajuste a su situación.</p>
-    </div>
-    <div class="services-grid reveal">
-      <div class="service-card">
-        <div class="service-img">
-          <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&q=80&fit=crop&crop=center" alt="Consulta médica presencial" loading="lazy" />
-        </div>
-        <div class="service-body">
-          <h3>Consulta Presencial</h3>
-          <p>Atención directa en consultorio, Clínica Reina Sofía, norte de Bogotá. Valoración clínica completa, diagnóstico y plan de tratamiento.</p>
-          <span class="service-tag">Consultorio 404 · Cl. 127 #21-60</span>
-        </div>
-      </div>
-      <div class="service-card">
-        <div class="service-img">
-          <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=600&q=80&fit=crop&crop=center" alt="Videoconsulta médica" loading="lazy" />
-        </div>
-        <div class="service-body">
-          <h3>Videoconsulta — Telemedicina</h3>
-          <p>Consulta virtual por videollamada con idéntica profundidad diagnóstica. Disponible desde cualquier ciudad de Colombia o el exterior.</p>
-          <span class="service-tag">Desde cualquier lugar del mundo</span>
-        </div>
-      </div>
-      <div class="service-card">
-        <div class="service-img">
-          <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=600&q=80&fit=crop&crop=center" alt="Psicoterapia" loading="lazy" />
-        </div>
-        <div class="service-body">
-          <h3>Psicoterapia</h3>
-          <p>Espacio de trabajo terapéutico para fortalecer recursos personales, procesar experiencias y construir cambios sostenibles.</p>
-          <span class="service-tag">Presencial y virtual</span>
-        </div>
-      </div>
-      <div class="service-card">
-        <div class="service-img">
-          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80&fit=crop&crop=center" alt="Certificado de lucidez mental" loading="lazy" />
-        </div>
-        <div class="service-body">
-          <h3>Certificado de Lucidez Mental</h3>
-          <p>Valoración especializada para personas mayores de 70 años que requieren certificado de lucidez mental para trámites notariales o legales.</p>
-          <span class="service-tag">Mayores de 70 años · Trámites notariales</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── TREATMENTS ── -->
-<section class="treatments" id="tratamientos">
-  <div class="container">
-    <div class="treatments-inner">
-      <div class="treatments-list-wrap reveal">
-        <div class="eyebrow">Tratamientos</div>
-        <h2 class="section-title">Condiciones que tratamos</h2>
-        <p class="section-sub">Si se reconoce en alguna de estas condiciones, el primer paso es una valoración diagnóstica.</p>
-        <ul class="treatments-list" style="margin-top:48px;">
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastornos de ansiedad
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Depresión mayor
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Estrés crónico
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastornos del sueño
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastorno de pánico
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastorno bipolar
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            TOC
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastornos alimentarios
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            TDAH (adultos y adolescentes)
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastornos de adaptación
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Demencia y deterioro cognitivo
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Esquizofrenia y psicosis
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastorno del espectro autista
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Trastornos de personalidad
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Estrés postraumático (PTSD)
-          </li>
-          <li>
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
-            Duelo y pérdida
-          </li>
-        </ul>
-      </div>
-
-      <div class="treatments-aside reveal reveal-d2">
-        <div class="treatments-photo">
-          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80&fit=crop&crop=center" alt="Consulta de salud mental" loading="lazy" />
-        </div>
-        <div class="treatments-cta">
-          <p>¿No sabe si su situación requiere atención psiquiátrica? Una primera consulta de valoración le dará claridad.</p>
-          <a class="btn btn-wa" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20consulta%20de%20valoraci%C3%B3n%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener" style="width:100%; justify-content:center;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Consulta de valoración
+        <div class="nav-right">
+          <a class="nav-cta" href="https://wa.me/573158917574" target="_blank">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Agenda tu cita
           </a>
+          <div class="nav-mobile-toggle" id="menu-toggle">
+            <span></span><span></span><span></span>
+          </div>
         </div>
       </div>
+    </div>
+  </nav>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#inicio" class="nav-link">Inicio</a>
+    <a href="#por-que" class="nav-link">Por qué elegirnos</a>
+    <a href="#servicios" class="nav-link">Servicios</a>
+    <a href="#tratamientos" class="nav-link">Tratamientos</a>
+    <a href="#ubicacion" class="nav-link">Ubicación y Contacto</a>
+    <div style="margin-top: 40px;">
+      <a href="tel:3158917574" class="btn btn-primary" style="width: 100%; justify-content: center;">Llamar ahora</a>
     </div>
   </div>
-</section>
 
-<!-- ── TESTIMONIALS ── -->
-<section class="testimonials" id="testimonios">
-  <div class="container">
-    <div class="testimonials-header reveal">
-      <div class="eyebrow">Pacientes</div>
-      <h2 class="section-title">Lo que dicen quienes<br/>ya dieron el primer paso.</h2>
-    </div>
-    <div class="testimonials-grid">
-      <div class="t-card reveal">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"El trato ha sido muy amable y profesional. Me hizo sentir confianza desde la primera consulta. Agradezco enormemente la atención recibida."</p>
-        <div class="t-meta">
-          <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <div><div class="t-name">Paciente verificado</div><div class="t-location">Bogotá</div></div>
-        </div>
+  <!-- ── HERO ── -->
+  <section class="hero" id="inicio">
+    <div class="hero-content reveal">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-text">Médico Psiquiatra · Bogotá, Colombia</span>
       </div>
-      <div class="t-card reveal reveal-d1">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"Desde el primer contacto recibimos una orientación clara y oportuna. Comenzamos el proceso con el especialista confiando plenamente en que será de gran ayuda."</p>
-        <div class="t-meta">
-          <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <div><div class="t-name">Paciente verificado</div><div class="t-location">Bogotá</div></div>
-        </div>
-      </div>
-      <div class="t-card reveal reveal-d2">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"Las consultas se realizan con el tiempo necesario, sin afán. El Doctor Calvo se toma el espacio para escuchar y explicar. Eso es difícil de encontrar hoy."</p>
-        <div class="t-meta">
-          <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <div><div class="t-name">Paciente verificado</div><div class="t-location">Bogotá</div></div>
-        </div>
-      </div>
-      <div class="t-card reveal reveal-d1">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"He decidido continuar mi proceso a través de consultas virtuales. El Doctor César me ha brindado confianza y una atención completamente profesional a distancia."</p>
-        <div class="t-meta">
-          <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <div><div class="t-name">Paciente verificado</div><div class="t-location">Medellín</div></div>
-        </div>
-      </div>
-      <div class="t-card reveal reveal-d2">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"Había intentado diferentes procesos sin los resultados esperados. Esta consulta con el Doctor Mauricio ha sido un punto de quiebre para entender y manejar mejor mi situación."</p>
-        <div class="t-meta">
-          <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <div><div class="t-name">Paciente verificado</div><div class="t-location">Colombia</div></div>
-        </div>
-      </div>
-      <div class="t-card reveal reveal-d3">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"Buscábamos opciones para mi abuelo con movilidad reducida. La videoconsulta facilitó todo enormemente. La atención fue impecable desde el primer momento."</p>
-        <div class="t-meta">
-          <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <div><div class="t-name">Familiar de paciente</div><div class="t-location">Bogotá</div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── VERIFICATION ── -->
-<section class="verification" id="verificacion">
-  <div class="container">
-    <div class="verification-inner">
-      <div class="reveal">
-        <div class="eyebrow">Habilitación</div>
-        <h2 class="section-title">Servicio habilitado por el Ministerio de Salud.</h2>
-        <p>El consultorio cumple todos los requisitos del Sistema Obligatorio de Garantía de Calidad en Salud de Colombia. Puede verificarlo directamente en el portal de Minsalud.</p>
-        <div class="v-list">
-          <div class="v-item">
-            <div class="v-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
-            </div>
-            <div class="v-text">
-              <strong>Distintivo de Habilitación DHSS0630915</strong>
-              <span>Ministerio de Salud y Protección Social de Colombia</span>
-            </div>
-          </div>
-          <div class="v-item">
-            <div class="v-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
-            </div>
-            <div class="v-text">
-              <strong>Registro ReTHUS verificado</strong>
-              <span>CC 19394695 · Colegio Médico Colombiano</span>
-            </div>
-          </div>
-          <div class="v-item">
-            <div class="v-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-            </div>
-            <div class="v-text">
-              <strong>Médico Cirujano — Universidad Nacional, 1989</strong>
-              <span>Registro profesional activo y vigente</span>
-            </div>
-          </div>
-          <div class="v-item">
-            <div class="v-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-            </div>
-            <div class="v-text">
-              <strong>Especialista en Psiquiatría — Universidad del Rosario, 1995</strong>
-              <span>Registro de especialidad activo y vigente</span>
-            </div>
-          </div>
-        </div>
-        <a class="v-link" href="https://prestadores.minsalud.gov.co/habilitacion/consultadistintivo_dhss.aspx" target="_blank" rel="noopener">
-          Verificar habilitación en Minsalud.gov.co
-          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+      <h1>Atención psiquiátrica con el <em>tiempo y la escucha</em> que usted merece.</h1>
+      <p class="hero-sub">El Dr. César Mauricio Calvo ofrece consultas con profundidad diagnóstica, sin afán y con un
+        enfoque humano. Presencial o videollamada.</p>
+      <div class="hero-btns">
+        <a class="btn btn-wa" href="https://wa.me/573158917574" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Agendar por WhatsApp
+        </a>
+        <a class="btn btn-ghost-white" href="#servicios">
+          Ver servicios
         </a>
       </div>
+      <div class="hero-detail">
+        <span><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg> Clínica Reina Sofía, Bogotá</span>
+        <span><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg> 315 891 7574</span>
+      </div>
+    </div>
 
-      <div class="v-seal-side reveal reveal-d2">
-        <div class="v-seal-photo">
-          <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=700&q=80&fit=crop&crop=center" alt="Clínica Reina Sofía Bogotá" loading="lazy" />
+    <div class="hero-image">
+      <img src="images/doctor.jpeg"
+        alt="Médico psiquiatra" />
+      <div class="hero-image-overlay"></div>
+      <div class="hero-badge reveal">
+        <div class="hero-badge-num"><span class="counter" data-target="68000">0</span>+</div>
+        <div class="hero-badge-label">Pacientes Atendidos</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <div class="stat-n"><span class="counter" data-target="25">0</span><sup>+</sup></div>
+          <div class="stat-l">Años de ejercicio profesional</div>
         </div>
-        <div class="v-seal-card">
-          <div class="v-seal-emblem">
-            <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+        <div class="stat reveal">
+          <div class="stat-n"><span class="counter" data-target="227000">0</span><sup>+</sup></div>
+          <div class="stat-l">Consultas realizadas</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-n">1989</div>
+          <div class="stat-l">Médico Cirujano desde</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-n">1995</div>
+          <div class="stat-l">Especialista en Psiquiatría desde</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CREDENTIALS ── -->
+  <section class="credentials">
+    <div class="container">
+      <div class="credentials-inner reveal">
+        <span class="credentials-label">Formación y habilitación</span>
+        <div class="credentials-items">
+          <div class="credential-pill">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path
+                d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+            </svg>
+            <div class="credential-pill-text">
+              <strong>Universidad Nacional de Colombia</strong>
+              <span>Médico Cirujano · 1989</span>
+              <div class="credential-verified">
+                <svg width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Verificado
+              </div>
+            </div>
           </div>
-          <div class="v-seal-info">
-            <strong>Habilitado · Minsalud Colombia</strong>
-            <span>Distintivo: DHSS0630915</span>
-            <span>Vigente · 2026</span>
+          <div class="credential-pill">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path
+                d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+            </svg>
+            <div class="credential-pill-text">
+              <strong>Universidad del Rosario</strong>
+              <span>Especialista en Psiquiatría · 1995</span>
+              <div class="credential-verified">
+                <svg width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Verificado
+              </div>
+            </div>
+          </div>
+          <div class="credential-pill">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path
+                d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            </svg>
+            <div class="credential-pill-text">
+              <strong>Habilitado por Minsalud</strong>
+              <span>Distintivo DHSS0630915 · ReTHUS CC 19394695</span>
+              <div class="credential-verified">
+                <svg width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Habilitado
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── LOCATION ── -->
-<section class="location" id="ubicacion">
-  <div class="container">
-    <div style="margin-bottom:56px;" class="reveal">
-      <div class="eyebrow">Ubicación</div>
-      <h2 class="section-title">Encuéntrenos en Bogotá.</h2>
-    </div>
-    <div class="location-inner">
-      <div class="reveal">
-        <h3>Consultorio 404</h3>
-        <div class="loc-items">
-          <div class="loc-item">
-            <div class="loc-item-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
-            </div>
-            <div class="loc-item-text">
-              <strong>Dirección</strong>
-              <span>Av. Calle 127 #21-60, Cons. 404<br/>Edificio de Consultorios Clínica Reina Sofía<br/>Barrio La Calleja · Norte de Bogotá</span>
-            </div>
-          </div>
-          <div class="loc-item">
-            <div class="loc-item-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-            </div>
-            <div class="loc-item-text">
-              <strong>Teléfono y WhatsApp</strong>
-              <span><a href="tel:3158917574">315 891 7574</a></span>
-            </div>
-          </div>
-          <div class="loc-item">
-            <div class="loc-item-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
-            </div>
-            <div class="loc-item-text">
-              <strong>Horarios de atención</strong>
-              <span>Lunes a viernes · Sábados con cita previa<br/>Consulte disponibilidad por WhatsApp</span>
-            </div>
-          </div>
-          <div class="loc-item">
-            <div class="loc-item-icon">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
-            </div>
-            <div class="loc-item-text">
-              <strong>Cómo llegar</strong>
-              <span>Transmilenio: estación Calle 127<br/>Parqueadero disponible en el edificio</span>
-            </div>
-          </div>
-        </div>
-        <div class="loc-btns">
-          <a class="btn btn-primary" href="https://www.google.com/maps/dir//Av.+Cl.+127+%2321-60,+Bogot%C3%A1" target="_blank" rel="noopener">
-            Cómo llegar
-            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  <!-- ── WHY ── -->
+  <section class="why" id="por-que">
+    <div class="container">
+      <div class="why-inner">
+        <div class="why-left reveal">
+          <div class="eyebrow">Por qué elegirnos</div>
+          <h2 class="section-title">Una consulta diferente.</h2>
+          <p class="section-sub">Aquí el tiempo de la cita es el que la situación requiere. No hay afán, no hay fórmulas
+            genéricas. Hay escucha real y un plan pensado para usted.</p>
+          <a class="btn btn-primary"
+            href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo"
+            target="_blank" rel="noopener" style="margin-top:28px;">
+            Agendar cita
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
           </a>
-          <a class="btn btn-ghost" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener">
-            Agendar por WhatsApp
+          <div class="why-photo">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=700&q=80&fit=crop&crop=center"
+              alt="Consultorio médico" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="why-list reveal reveal-d1">
+          <div class="why-item">
+            <span class="why-num">01</span>
+            <div class="why-content">
+              <h3>Consultas sin prisa</h3>
+              <p>Cada cita tiene el tiempo necesario para escuchar, entender y orientar con claridad. Sin límite de
+                reloj, sin protocolos apresurados.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-num">02</span>
+            <div class="why-content">
+              <h3>Diagnóstico integral</h3>
+              <p>Se evalúa el contexto completo —biológico, psicológico y social— para un plan de tratamiento que tenga
+                sentido para su vida.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-num">03</span>
+            <div class="why-content">
+              <h3>Disponibilidad real</h3>
+              <p>Citas disponibles con rapidez. Sin semanas de espera. El agendamiento es directo, sin intermediarios ni
+                procesos complicados.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-num">04</span>
+            <div class="why-content">
+              <h3>25 años de práctica sostenida</h3>
+              <p>Más de 227.000 consultas realizadas en Colombia. Experiencia clínica acumulada que se traduce en
+                criterio diagnóstico sólido.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-num">05</span>
+            <div class="why-content">
+              <h3>Presencial y videoconsulta</h3>
+              <p>Consulte en el consultorio de la Clínica Reina Sofía o por videollamada desde cualquier ciudad del país
+                o desde el exterior.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-num">06</span>
+            <div class="why-content">
+              <h3>Confidencialidad y ética</h3>
+              <p>Su proceso es estrictamente confidencial. El marco ético y deontológico de la práctica médica es
+                innegociable aquí.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="services-header">
+        <div class="reveal">
+          <div class="eyebrow">Servicios</div>
+          <h2 class="section-title">¿Cómo podemos<br />ayudarle?</h2>
+        </div>
+        <p class="section-sub reveal reveal-d1" style="max-width:360px; margin-top:0;">La misma calidad diagnóstica,
+          adaptada al formato que mejor se ajuste a su situación.</p>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&q=80&fit=crop&crop=center"
+              alt="Consulta médica presencial" loading="lazy" />
+          </div>
+          <div class="service-body">
+            <h3>Consulta Presencial</h3>
+            <p>Atención directa en consultorio, Clínica Reina Sofía, norte de Bogotá. Valoración clínica completa,
+              diagnóstico y plan de tratamiento.</p>
+            <span class="service-tag">Consultorio 404 · Cl. 127 #21-60</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=600&q=80&fit=crop&crop=center"
+              alt="Videoconsulta médica" loading="lazy" />
+          </div>
+          <div class="service-body">
+            <h3>Videoconsulta — Telemedicina</h3>
+            <p>Consulta virtual por videollamada con idéntica profundidad diagnóstica. Disponible desde cualquier ciudad
+              de Colombia o el exterior.</p>
+            <span class="service-tag">Desde cualquier lugar del mundo</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=600&q=80&fit=crop&crop=center"
+              alt="Psicoterapia" loading="lazy" />
+          </div>
+          <div class="service-body">
+            <h3>Psicoterapia</h3>
+            <p>Espacio de trabajo terapéutico para fortalecer recursos personales, procesar experiencias y construir
+              cambios sostenibles.</p>
+            <span class="service-tag">Presencial y virtual</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80&fit=crop&crop=center"
+              alt="Certificado de lucidez mental" loading="lazy" />
+          </div>
+          <div class="service-body">
+            <h3>Certificado de Lucidez Mental</h3>
+            <p>Valoración especializada para personas mayores de 70 años que requieren certificado de lucidez mental
+              para trámites notariales o legales.</p>
+            <span class="service-tag">Mayores de 70 años · Trámites notariales</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TREATMENTS ── -->
+  <section class="treatments" id="tratamientos">
+    <div class="container">
+      <div class="treatments-inner">
+        <div class="treatments-list-wrap reveal">
+          <div class="eyebrow">Tratamientos</div>
+          <h2 class="section-title">Condiciones que tratamos</h2>
+          <p class="section-sub">Si se reconoce en alguna de estas condiciones, el primer paso es una valoración
+            diagnóstica.</p>
+          <ul class="treatments-list" style="margin-top:48px;">
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastornos de ansiedad
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Depresión mayor
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Estrés crónico
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastornos del sueño
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastorno de pánico
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastorno bipolar
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              TOC
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastornos alimentarios
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              TDAH (adultos y adolescentes)
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastornos de adaptación
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Demencia y deterioro cognitivo
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Esquizofrenia y psicosis
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastorno del espectro autista
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Trastornos de personalidad
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Estrés postraumático (PTSD)
+            </li>
+            <li>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+              </svg>
+              Duelo y pérdida
+            </li>
+          </ul>
+        </div>
+
+        <div class="treatments-aside reveal reveal-d2">
+          <div class="treatments-photo">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80&fit=crop&crop=center"
+              alt="Consulta de salud mental" loading="lazy" />
+          </div>
+          <div class="treatments-cta">
+            <p>¿No sabe si su situación requiere atención psiquiátrica? Una primera consulta de valoración le dará
+              claridad.</p>
+            <a class="btn btn-wa"
+              href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20consulta%20de%20valoraci%C3%B3n%20con%20el%20Dr.%20Calvo"
+              target="_blank" rel="noopener" style="width:100%; justify-content:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Consulta de valoración
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <div class="eyebrow">Pacientes</div>
+        <h2 class="section-title">Lo que dicen quienes<br />ya dieron el primer paso.</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="t-card reveal">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"El trato ha sido muy amable y profesional. Me hizo sentir confianza desde la primera
+            consulta. Agradezco enormemente la atención recibida."</p>
+          <div class="t-meta">
+            <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg></div>
+            <div>
+              <div class="t-name">Paciente verificado</div>
+              <div class="t-location">Bogotá</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal reveal-d1">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Desde el primer contacto recibimos una orientación clara y oportuna. Comenzamos el proceso
+            con el especialista confiando plenamente en que será de gran ayuda."</p>
+          <div class="t-meta">
+            <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg></div>
+            <div>
+              <div class="t-name">Paciente verificado</div>
+              <div class="t-location">Bogotá</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal reveal-d2">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Las consultas se realizan con el tiempo necesario, sin afán. El Doctor Calvo se toma el
+            espacio para escuchar y explicar. Eso es difícil de encontrar hoy."</p>
+          <div class="t-meta">
+            <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg></div>
+            <div>
+              <div class="t-name">Paciente verificado</div>
+              <div class="t-location">Bogotá</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal reveal-d1">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"He decidido continuar mi proceso a través de consultas virtuales. El Doctor César me ha
+            brindado confianza y una atención completamente profesional a distancia."</p>
+          <div class="t-meta">
+            <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg></div>
+            <div>
+              <div class="t-name">Paciente verificado</div>
+              <div class="t-location">Medellín</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal reveal-d2">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Había intentado diferentes procesos sin los resultados esperados. Esta consulta con el
+            Doctor Mauricio ha sido un punto de quiebre para entender y manejar mejor mi situación."</p>
+          <div class="t-meta">
+            <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg></div>
+            <div>
+              <div class="t-name">Paciente verificado</div>
+              <div class="t-location">Colombia</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal reveal-d3">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Buscábamos opciones para mi abuelo con movilidad reducida. La videoconsulta facilitó todo
+            enormemente. La atención fue impecable desde el primer momento."</p>
+          <div class="t-meta">
+            <div class="t-avatar"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg></div>
+            <div>
+              <div class="t-name">Familiar de paciente</div>
+              <div class="t-location">Bogotá</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── VERIFICATION ── -->
+  <section class="verification" id="verificacion">
+    <div class="container">
+      <div class="verification-inner">
+        <div class="reveal">
+          <div class="eyebrow">Habilitación</div>
+          <h2 class="section-title">Servicio habilitado por el Ministerio de Salud.</h2>
+          <p>El consultorio cumple todos los requisitos del Sistema Obligatorio de Garantía de Calidad en Salud de
+            Colombia. Puede verificarlo directamente en el portal de Minsalud.</p>
+          <div class="v-list">
+            <div class="v-item">
+              <div class="v-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path
+                    d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                </svg>
+              </div>
+              <div class="v-text">
+                <strong>Distintivo de Habilitación DHSS0630915</strong>
+                <span>Ministerio de Salud y Protección Social de Colombia</span>
+              </div>
+            </div>
+            <div class="v-item">
+              <div class="v-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path
+                    d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                </svg>
+              </div>
+              <div class="v-text">
+                <strong>Registro ReTHUS verificado</strong>
+                <span>CC 19394695 · Colegio Médico Colombiano</span>
+              </div>
+            </div>
+            <div class="v-item">
+              <div class="v-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path
+                    d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                </svg>
+              </div>
+              <div class="v-text">
+                <strong>Médico Cirujano — Universidad Nacional, 1989</strong>
+                <span>Registro profesional activo y vigente</span>
+              </div>
+            </div>
+            <div class="v-item">
+              <div class="v-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path
+                    d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                </svg>
+              </div>
+              <div class="v-text">
+                <strong>Especialista en Psiquiatría — Universidad del Rosario, 1995</strong>
+                <span>Registro de especialidad activo y vigente</span>
+              </div>
+            </div>
+          </div>
+          <a class="v-link" href="https://prestadores.minsalud.gov.co/habilitacion/consultadistintivo_dhss.aspx"
+            target="_blank" rel="noopener">
+            Verificar habilitación en Minsalud.gov.co
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+            </svg>
           </a>
         </div>
-      </div>
-      <div class="map-wrap reveal reveal-d1">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.4!2d-74.045!3d4.706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a5e2b6c7d8f%3A0x1234567890abcdef!2sAv.%20Cl.%20127%20%2321-60%2C%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1714000000000!5m2!1ses!2sco"
-          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="Ubicación Consultorio 404, Clínica Reina Sofía">
-        </iframe>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ── FINAL CTA ── -->
-<section class="final-cta" style="padding: 120px 0; background: var(--navy-deep); position: relative; overflow: hidden;">
-  <div class="container">
-    <div class="final-cta-card reveal" style="background: var(--navy); border-radius: var(--radius-lg); padding: 80px 60px; position: relative; overflow: hidden; border: 1px solid var(--border-light);">
-      <div style="position: relative; z-index: 2; max-width: 600px;">
-        <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); color: #fff; margin-bottom: 24px;">No tiene que enfrentar esto por su cuenta.</h2>
-        <p style="font-size: 1.2rem; color: rgba(255,255,255,0.6); margin-bottom: 48px; line-height: 1.7;">Una valoración profesional es el primer paso hacia la recuperación. Agende su cita hoy mismo.</p>
-        <div class="final-cta-btns" style="display: flex; flex-wrap: wrap; gap: 20px;">
-          <a class="btn btn-wa" href="https://wa.me/573158917574" style="padding: 20px 40px; font-size: 1.1rem;">Agendar por WhatsApp</a>
-          <a class="btn btn-ghost-white" href="tel:3158917574" style="padding: 20px 40px; font-size: 1.1rem;">Llamar ahora</a>
+        <div class="v-seal-side reveal reveal-d2">
+          <div class="v-seal-photo">
+            <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=700&q=80&fit=crop&crop=center"
+              alt="Clínica Reina Sofía Bogotá" loading="lazy" />
+          </div>
+          <div class="v-seal-card">
+            <div class="v-seal-emblem">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24">
+                <path
+                  d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <div class="v-seal-info">
+              <strong>Habilitado · Minsalud Colombia</strong>
+              <span>Distintivo: DHSS0630915</span>
+              <span>Vigente · 2026</span>
+            </div>
+          </div>
         </div>
       </div>
-      <!-- Background decoration -->
-      <div style="position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: var(--teal); filter: blur(150px); opacity: 0.15;"></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── FOOTER ── -->
-<footer>
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <strong>Dr. César Mauricio Calvo Guillén</strong>
-        <div class="footer-brand-sub">Médico Psiquiatra · Bogotá, Colombia</div>
-        <p>Más de 25 años dedicados a la salud mental. Atención presencial en Clínica Reina Sofía y videoconsulta desde cualquier lugar.</p>
-        <div class="footer-emergency">
-          Aviso importante: este sitio no es un servicio de urgencias. En caso de crisis o emergencia, acuda a la sala de urgencias de la clínica más cercana o llame al 123.
+  <!-- ── LOCATION ── -->
+  <section class="location" id="ubicacion">
+    <div class="container">
+      <div style="margin-bottom:56px;" class="reveal">
+        <div class="eyebrow">Ubicación</div>
+        <h2 class="section-title">Encuéntrenos en Bogotá.</h2>
+      </div>
+      <div class="location-inner">
+        <div class="reveal">
+          <h3>Consultorio 404</h3>
+          <div class="loc-items">
+            <div class="loc-item">
+              <div class="loc-item-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+              </div>
+              <div class="loc-item-text">
+                <strong>Dirección</strong>
+                <span>Av. Calle 127 #21-60, Cons. 404<br />Edificio de Consultorios Clínica Reina Sofía<br />Barrio La
+                  Calleja · Norte de Bogotá</span>
+              </div>
+            </div>
+            <div class="loc-item">
+              <div class="loc-item-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path
+                    d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </div>
+              <div class="loc-item-text">
+                <strong>Teléfono y WhatsApp</strong>
+                <span><a href="tel:3158917574">315 891 7574</a></span>
+              </div>
+            </div>
+            <div class="loc-item">
+              <div class="loc-item-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 6v6l4 2" />
+                </svg>
+              </div>
+              <div class="loc-item-text">
+                <strong>Horarios de atención</strong>
+                <span>Lunes a viernes · Sábados con cita previa<br />Consulte disponibilidad por WhatsApp</span>
+              </div>
+            </div>
+            <div class="loc-item">
+              <div class="loc-item-icon">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path
+                    d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                </svg>
+              </div>
+              <div class="loc-item-text">
+                <strong>Cómo llegar</strong>
+                <span>Transmilenio: estación Calle 127<br />Parqueadero disponible en el edificio</span>
+              </div>
+            </div>
+          </div>
+          <div class="loc-btns">
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir//Av.+Cl.+127+%2321-60,+Bogot%C3%A1"
+              target="_blank" rel="noopener">
+              Cómo llegar
+              <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost"
+              href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo"
+              target="_blank" rel="noopener">
+              Agendar por WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="map-wrap reveal reveal-d1">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.4!2d-74.045!3d4.706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a5e2b6c7d8f%3A0x1234567890abcdef!2sAv.%20Cl.%20127%20%2321-60%2C%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1714000000000!5m2!1ses!2sco"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación Consultorio 404, Clínica Reina Sofía">
+          </iframe>
         </div>
       </div>
-      <div class="footer-col">
-        <h4>Contacto</h4>
-        <a href="tel:3158917574">315 891 7574</a>
-        <a href="https://wa.me/573158917574" target="_blank" rel="noopener">WhatsApp directo</a>
-        <a href="https://medicopsiquiatrabogota.com" target="_blank" rel="noopener">medicopsiquiatrabogota.com</a>
-        <p>Av. Cl. 127 #21-60, Cons. 404<br/>Bogotá D.C., Colombia</p>
-      </div>
-      <div class="footer-col">
-        <h4>Servicios</h4>
-        <a href="#servicios">Consulta presencial</a>
-        <a href="#servicios">Videoconsulta</a>
-        <a href="#servicios">Psicoterapia</a>
-        <a href="#servicios">Certificado de lucidez</a>
-        <a href="#verificacion">Habilitación Minsalud</a>
+    </div>
+  </section>
+
+  <!-- ── FINAL CTA ── -->
+  <section class="final-cta"
+    style="padding: 120px 0; background: var(--navy-deep); position: relative; overflow: hidden;">
+    <div class="container">
+      <div class="final-cta-card reveal"
+        style="background: var(--navy); border-radius: var(--radius-lg); padding: 80px 60px; position: relative; overflow: hidden; border: 1px solid var(--border-light);">
+        <div style="position: relative; z-index: 2; max-width: 600px;">
+          <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); color: #fff; margin-bottom: 24px;">No tiene que enfrentar esto
+            por su cuenta.</h2>
+          <p style="font-size: 1.2rem; color: rgba(255,255,255,0.6); margin-bottom: 48px; line-height: 1.7;">Una
+            valoración profesional es el primer paso hacia la recuperación. Agende su cita hoy mismo.</p>
+          <div class="final-cta-btns" style="display: flex; flex-wrap: wrap; gap: 20px;">
+            <a class="btn btn-wa" href="https://wa.me/573158917574"
+              style="padding: 20px 40px; font-size: 1.1rem;">Agendar por WhatsApp</a>
+            <a class="btn btn-ghost-white" href="tel:3158917574" style="padding: 20px 40px; font-size: 1.1rem;">Llamar
+              ahora</a>
+          </div>
+        </div>
+        <!-- Background decoration -->
+        <div
+          style="position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: var(--teal); filter: blur(150px); opacity: 0.15;">
+        </div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Dr. César Mauricio Calvo Guillén · Todos los derechos reservados</span>
-      <span>Habilitación DHSS0630915 · ReTHUS CC 19394695</span>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>Dr. César Mauricio Calvo Guillén</strong>
+          <div class="footer-brand-sub">Médico Psiquiatra · Bogotá, Colombia</div>
+          <p>Más de 25 años dedicados a la salud mental. Atención presencial en Clínica Reina Sofía y videoconsulta
+            desde cualquier lugar.</p>
+          <div class="footer-emergency">
+            Aviso importante: este sitio no es un servicio de urgencias. En caso de crisis o emergencia, acuda a la sala
+            de urgencias de la clínica más cercana o llame al 123.
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="tel:3158917574">315 891 7574</a>
+          <a href="https://wa.me/573158917574" target="_blank" rel="noopener">WhatsApp directo</a>
+          <a href="https://medicopsiquiatrabogota.com" target="_blank" rel="noopener">medicopsiquiatrabogota.com</a>
+          <p>Av. Cl. 127 #21-60, Cons. 404<br />Bogotá D.C., Colombia</p>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <a href="#servicios">Consulta presencial</a>
+          <a href="#servicios">Videoconsulta</a>
+          <a href="#servicios">Psicoterapia</a>
+          <a href="#servicios">Certificado de lucidez</a>
+          <a href="#verificacion">Habilitación Minsalud</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Dr. César Mauricio Calvo Guillén · Todos los derechos reservados</span>
+        <span>Habilitación DHSS0630915 · ReTHUS CC 19394695</span>
+      </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
-<!-- ── WA FLOAT ── -->
-<a class="wa-float" href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
-  <span class="wa-float-label">Agendar cita</span>
-  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-</a>
+  <!-- ── WA FLOAT ── -->
+  <a class="wa-float"
+    href="https://wa.me/573158917574?text=Hola%2C%20quiero%20agendar%20una%20cita%20con%20el%20Dr.%20Calvo"
+    target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <span class="wa-float-label">Agendar cita</span>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
 
-<script>
-  // ── LENIS SMOOTH SCROLL ──
-  const lenis = new Lenis();
-  lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add((time) => {
-    lenis.raf(time * 1000);
-  });
-  gsap.ticker.lagSmoothing(0);
-
-  // ── NAV SCROLL EFFECT ──
-  const nav = document.querySelector('.nav');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      nav.classList.add('scrolled');
-    } else {
-      nav.classList.remove('scrolled');
-    }
-  });
-
-  // ── MOBILE MENU ──
-  const menuToggle = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const menuLinks = mobileMenu.querySelectorAll('.nav-link');
-
-  menuToggle.addEventListener('click', () => {
-    mobileMenu.classList.toggle('active');
-    menuToggle.classList.toggle('active');
-  });
-
-  menuLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.remove('active');
-      menuToggle.classList.remove('active');
+  <script>
+    // ── LENIS SMOOTH SCROLL ──
+    const lenis = new Lenis();
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
     });
-  });
+    gsap.ticker.lagSmoothing(0);
 
-  // ── GSAP ANIMATIONS ──
-  gsap.registerPlugin(ScrollTrigger);
+    // ── NAV SCROLL EFFECT ──
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
 
-  // Reveal animations
-  const reveals = document.querySelectorAll('.reveal');
-  reveals.forEach((el) => {
-    // We use fromTo to ensure they actually become visible
-    gsap.fromTo(el, 
-      { 
-        autoAlpha: 0, // autoAlpha handles both opacity and visibility:hidden
-        y: 40 
-      },
-      {
-        scrollTrigger: {
-          trigger: el,
-          start: "top 90%",
-          toggleActions: "play none none none"
+    // ── MOBILE MENU ──
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuLinks = mobileMenu.querySelectorAll('.nav-link');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+    });
+
+    menuLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+        menuToggle.classList.remove('active');
+      });
+    });
+
+    // ── GSAP ANIMATIONS ──
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Reveal animations
+    const reveals = document.querySelectorAll('.reveal');
+    reveals.forEach((el) => {
+      // We use fromTo to ensure they actually become visible
+      gsap.fromTo(el,
+        {
+          autoAlpha: 0, // autoAlpha handles both opacity and visibility:hidden
+          y: 40
         },
-        autoAlpha: 1,
-        y: 0,
-        duration: 1.2,
-        ease: "power3.out",
-        overwrite: "auto"
-      }
-    );
-  });
-
-  // Hero specifically
-  gsap.fromTo(".hero h1", 
-    { autoAlpha: 0, y: 60 },
-    { autoAlpha: 1, y: 0, duration: 1.5, ease: "power4.out", delay: 0.4 }
-  );
-
-  gsap.fromTo(".hero-sub", 
-    { autoAlpha: 0, y: 30 },
-    { autoAlpha: 1, y: 0, duration: 1.2, ease: "power3.out", delay: 0.7 }
-  );
-
-  gsap.fromTo(".hero-btns",
-    { autoAlpha: 0, y: 20 },
-    { autoAlpha: 1, y: 0, duration: 1, ease: "power3.out", delay: 0.9 }
-  );
-
-  // Counters
-  const counters = document.querySelectorAll('.counter');
-  counters.forEach(counter => {
-    const target = parseInt(counter.dataset.target);
-    const obj = { val: 0 };
-    
-    gsap.to(obj, {
-      scrollTrigger: {
-        trigger: counter,
-        start: "top 90%",
-      },
-      val: target,
-      duration: 2,
-      ease: "power2.out",
-      onUpdate: () => {
-        counter.innerText = Math.floor(obj.val).toLocaleString('es-CO');
-      }
+        {
+          scrollTrigger: {
+            trigger: el,
+            start: "top 90%",
+            toggleActions: "play none none none"
+          },
+          autoAlpha: 1,
+          y: 0,
+          duration: 1.2,
+          ease: "power3.out",
+          overwrite: "auto"
+        }
+      );
     });
-  });
-</script>
+
+    // Hero specifically
+    gsap.fromTo(".hero h1",
+      { autoAlpha: 0, y: 60 },
+      { autoAlpha: 1, y: 0, duration: 1.5, ease: "power4.out", delay: 0.4 }
+    );
+
+    gsap.fromTo(".hero-sub",
+      { autoAlpha: 0, y: 30 },
+      { autoAlpha: 1, y: 0, duration: 1.2, ease: "power3.out", delay: 0.7 }
+    );
+
+    gsap.fromTo(".hero-btns",
+      { autoAlpha: 0, y: 20 },
+      { autoAlpha: 1, y: 0, duration: 1, ease: "power3.out", delay: 0.9 }
+    );
+
+    // Counters
+    const counters = document.querySelectorAll('.counter');
+    counters.forEach(counter => {
+      const target = parseInt(counter.dataset.target);
+      const obj = { val: 0 };
+
+      gsap.to(obj, {
+        scrollTrigger: {
+          trigger: counter,
+          start: "top 90%",
+        },
+        val: target,
+        duration: 2,
+        ease: "power2.out",
+        onUpdate: () => {
+          counter.innerText = Math.floor(obj.val).toLocaleString('es-CO');
+        }
+      });
+    });
+  </script>
 </body>
+
 </html>
